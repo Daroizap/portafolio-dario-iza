@@ -260,6 +260,7 @@
 
       <!-- Controles de acción -->
       <div class="flex items-center gap-2 no-print">
+        <button type="button" id="btn-language" class="rounded-full border border-line bg-paper-card text-ink px-3 py-2 font-mono-ed text-[10px] uppercase tracking-[0.12em] hover:border-ink transition-colors cursor-pointer" aria-label="Switch to English" title="English">English</button>
         <button type="button" id="btn-toggle-drawer" class="inline-flex items-center gap-2 rounded-full bg-ink text-paper px-3.5 py-2 font-mono-ed text-[10px] uppercase tracking-[0.13em] hover:bg-vermilion transition-colors cursor-pointer">
           <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
             <rect x="3" y="4" width="18" height="16" rx="2"></rect>
@@ -771,7 +772,7 @@
                 <div class="pt-3 border-t border-line flex items-center justify-between gap-2">
                   <span class="font-mono-ed text-[9.5px] text-ink-soft truncate max-w-[62%]" title="20240413_184323.jpg">20240413_184323.jpg</span>
                   <button type="button" data-action="open-lightbox" data-id="oxford-2024" class="font-mono-ed text-[10px] uppercase tracking-[0.13em] text-vermilion hover:text-ink transition-colors whitespace-nowrap cursor-pointer">
-                    Ver ficha →
+                    ${t('Ver ficha →')}
                   </button>
                 </div>
               </div>
@@ -857,7 +858,7 @@
                     </svg>
                   </div>
                   <h3 class="font-serif-ed text-2xl sm:text-[1.75rem] font-medium leading-snug text-paper">
-                    Manual de Justicia Indígena con Perspectiva de Género
+                    ${t('Manual de Justicia Indígena con Perspectiva de Género')}
                   </h3>
                   <p class="font-mono-ed text-[10px] uppercase tracking-wider text-ochre">MICC · 2024 · Coeditor y compilador</p>
                   <p class="text-xs sm:text-sm text-paper/80 font-light leading-relaxed">
@@ -2047,6 +2048,279 @@
     const DB_STORE = 'photos';
     const loadedSources = {}; // { [itemId]: dataUrlOrRelativePath }
     const failedIds = new Set();
+    const ENGLISH = {
+      'Darío Javier Iza Pilaquinga — Portafolio Editorial': 'Darío Javier Iza Pilaquinga — Editorial Portfolio',
+      'Archivo & Portafolio Editorial': 'Archive & Editorial Portfolio',
+      'Secciones principales': 'Main sections',
+      'Ejes': 'Areas of work',
+      'Archivo visual': 'Visual archive',
+      'Obra editorial': 'Publications',
+      'Ponencias': 'Talks',
+      'English': 'Español',
+      'Cambiar a español': 'Switch to Spanish',
+      'Switch to English': 'Cambiar a inglés',
+      'Vincular fotos': 'Manage photos',
+      'Trazos': 'Overlays',
+      'Mostrar u ocultar ilustraciones sobre las fotos': 'Show or hide illustrations over the photos',
+      'Imprimir o guardar como PDF': 'Print or save as PDF',
+      'Descargar archivo HTML final': 'Download the standalone HTML file',
+      'Descargar versión final en HTML': 'Download the final HTML version',
+      'Descargar': 'Download',
+      'Integración segura de fotografías y portadas': 'Photo and book-cover manager',
+      'Vincula tus 12 imágenes en un solo paso': 'Add all 12 images at once',
+      'Cerrar panel de fotos': 'Close photo panel',
+      'imágenes': 'images',
+      'Arrastra aquí tus 10 fotografías y las 2 portadas (.jpg / .jpeg / .png)': 'Drop your 10 photos and 2 book covers here (.jpg / .jpeg / .png)',
+      'Se emparejan por nombre (ej.': 'Images are matched by filename (e.g.',
+      'resistencia': 'resistance',
+      ') y se optimizan automáticamente.': ') and optimized automatically.',
+      'Seleccionar fotos': 'Select photos',
+      'Buscar en carpeta': 'Look in folder',
+      'Útil si guardaste este archivo en la misma carpeta que tus fotos': 'Useful if this file is in the same folder as your photos',
+      'Descargar versión final (.html)': 'Download final version (.html)',
+      'Limpiar': 'Clear',
+      'Portada · ': 'Cover · ',
+      'Tus fotos aún no están vinculadas en esta vista previa (0/12).': 'Your photos are not linked in this preview yet (0/12).',
+      'Al actualizar el código, el visor se recarga limpio. Elige tus 10 fotos y 2 portadas una sola vez y luego pulsa': 'When the code is updated, the preview reloads without saved images. Select your 10 photos and 2 covers once, then click',
+      'Descargar': 'Download',
+      'para guardarlas incrustadas para siempre.': 'to embed them permanently.',
+      'Subir fotos ahora': 'Add photos now',
+      'Ocultar': 'Hide',
+      'Quito · Pueblo Kitu Kara · Universidad Amawtay Wasi': 'Quito · Kitu Kara People · Amawtay Wasi University',
+      'Antropología · Poesía · Derechos colectivos · Comunicación comunitaria · Edición': 'Anthropology · Poetry · Collective rights · Community communications · Editing',
+      'Trabajo en el cruce entre el derecho propio, la investigación territorial, el archivo documental y la palabra pública. Desde las comunidades andinas y el diálogo intercultural hasta espacios académicos y multilaterales como Oxford, la ONU, París y Berlín, acompaño procesos de justicia indígena, defensa de la naturaleza y memoria colectiva.': 'My work brings together Indigenous law, territorial research, documentary archives, and public discourse. From Andean communities and intercultural dialogue to academic and multilateral spaces such as Oxford, the United Nations, Paris, and Berlin, I support Indigenous justice, environmental defense, and collective memory.',
+      'Explorar archivo': 'Explore the archive',
+      'Ver ponencias': 'View talks',
+      'Copiar bio breve': 'Copy short bio',
+      'Ponencias internacionales': 'International talks',
+      'Poemarios publicados': 'Published poetry books',
+      'Láminas documentales': 'Documentary photographs',
+      'Ciclo reciente': 'Recent work',
+      'Lámina 01 · Portada': 'Image 01 · Cover',
+      'Agregar esta foto': 'Add this photo',
+      'University of Oxford · 2024': 'University of Oxford · 2024',
+      'Ver ficha +': 'View details +',
+      'Ver ficha →': 'View details →',
+      'Ampliar fotografía principal de Oxford 2024': 'Enlarge the main Oxford 2024 photo',
+      'Darío Iza Pilaquinga en University of Oxford, abril de 2024': 'Darío Iza Pilaquinga at the University of Oxford, April 2024',
+      'Arquitectura del trabajo': 'The work',
+      'Cuatro ejes, una misma práctica': 'Four areas, one shared practice',
+      'La investigación académica, el litigio simbólico, la ceremonia comunitaria y la crónica no son compartimentos separados: se sostienen mutuamente.': 'Academic research, advocacy, community ceremony, and storytelling are not separate endeavors; they sustain one another.',
+      'Territorio y autoridad propia': 'Territory and self-governance',
+      'Acompañamiento a cabildos, comunas y autoridades del Pueblo Kitu Kara y movimientos indígenas en autodeterminación, propiedad comunitaria y fortalecimiento organizativo.': 'Supporting Kitu Kara councils, communities, authorities, and Indigenous movements in self-determination, collective land rights, and organizational strengthening.',
+      'Asamblea · Chakana · Vara de Mando': 'Assembly · Chakana · Staff of authority',
+      'Diplomacia e incidencia global': 'Diplomacy and global advocacy',
+      'Representación e interlocución en Naciones Unidas, universidades europeas y congresos internacionales como Oxford, LASA París, Montpellier y Freie Universität Berlin.': 'Representation and dialogue at the United Nations, European universities, and international conferences in Oxford, Paris (LASA), Montpellier, and at Freie Universität Berlin.',
+      'Plurinacionalidad · ONU · Academia': 'Plurinationality · UN · Academia',
+      'Archivo, ritual y naturaleza': 'Archives, ceremony, and nature',
+      'Antropología visual, defensa de la Pachamama como titular de derechos, documentación de prácticas espirituales, agua, medicina ancestral y procesos comunitarios en marcha.': 'Visual anthropology; advocacy for the Pachamama as a rights-holder; and documentation of spiritual practices, water, ancestral medicine, and ongoing community processes.',
+      'Churo · Registro · Ecología política': 'Churo · Documentation · Political ecology',
+      'Poesía, edición y crónica': 'Poetry, publishing, and storytelling',
+      'Poesía comunitaria y épica social en coautoría, compilación jurídica con perspectiva de género y crónicas testimoniales en primera persona sobre derechos humanos.': 'Co-authored community poetry and social verse, gender-focused legal compilations, and first-person testimonial narratives on human rights.',
+      'Poemarios · Libros · Memoria': 'Poetry · Books · Memory',
+      'Galería mixta · Fotografía y trazo simbólico': 'Photo gallery · Photography and symbolic linework',
+      'Archivo documental': 'Documentary archive',
+      'Filtrar archivo por categoría': 'Filter the archive by category',
+      'Todos (13)': 'All (13)',
+      'Territorio': 'Territory',
+      'Diplomacia y Academia': 'Diplomacy and Academia',
+      'Ritual y Archivo': 'Ceremony and Archives',
+      'Publicaciones': 'Publications',
+      'Oxford: Academia e identidad desde el sur': 'Oxford: Academia and identity from the Global South',
+      'Portada de Somos': 'Cover of Somos',
+      'Portada de Resistencia': 'Cover of Resistencia',
+      'Portada del poemario Resistencia (2024)': 'Cover of the poetry book Resistencia (2024)',
+      'Ver o cargar portada del poemario Resistencia': 'View or upload the cover of the poetry book Resistencia',
+      'Ver detalle →': 'View details →',
+      'Participación en el marco de la Critical Indigenous Studies Network Conference en The Oxford Research Centre in the Humanities (TORCH), St. Anne’s College, University of Oxford. Un diálogo frontal entre el pensamiento crítico universitario y las epistemologías andinas.': 'Participation in the Critical Indigenous Studies Network Conference at The Oxford Research Centre in the Humanities (TORCH), St Anne’s College, University of Oxford. A direct dialogue between critical university thought and Andean epistemologies.',
+      'Vara de Mando y autoridad comunitaria': 'The Staff of Authority and community leadership',
+      'Pueblo Kitu Kara · Nacionalidad Kichwa': 'Kitu Kara People · Kichwa Nation',
+      'Autoridades del Pueblo Kitu Kara reunidas bajo el símbolo solar de ocho puntas. El ejercicio de la palabra, la Vara de Mando y el gobierno propio como pilares del pluralismo jurídico y la defensa territorial.': 'Kitu Kara authorities gather beneath the eight-pointed sun symbol. Dialogue, the Staff of Authority, and self-governance are foundations of legal pluralism and territorial defense.',
+      'Vertiente sagrada y llamado del churo': 'Sacred spring and the call of the churo',
+      'Territorio Kitu · Octubre de 2024': 'Kitu territory · October 2024',
+      'Recorrido territorial junto a una vertiente natural acompañada por el sonido ritual del churo (pututu). Registro de la relación inseparable entre agua, espiritualidad y memoria ancestral.': 'A territorial journey to a natural spring accompanied by the ritual sound of the churo (pututu), documenting the inseparable ties between water, spirituality, and ancestral memory.',
+      'Manual de Justicia Indígena con Perspectiva de Género': 'Indigenous Justice Handbook with a Gender Perspective',
+      'MICC · 2024 · Coeditor y compilador': 'MICC · 2024 · Co-editor and compiler',
+      '7 capítulos, 10 sentencias clave de la Corte Constitucional, protocolo contra violencias y anexos operativos para autoridades y cabildos comunitarios.': 'Seven chapters, 10 landmark Constitutional Court rulings, a violence-response protocol, and practical resources for community authorities and councils.',
+      'Crónicas testimoniales': 'Testimonial narratives',
+      'Narrativas en primera persona sobre': 'First-person accounts of',
+      'Obra destacada': 'Featured work',
+      'Ver detalle →': 'View details →',
+      'Fuego, palabra y registro audiovisual': 'Fire, words, and visual documentation',
+      'Ceremonia y cine documental · Octubre de 2024': 'Ceremony and documentary film · October 2024',
+      'Encuentro nocturno alrededor del sahumerio y las velas, documentado por equipo audiovisual. Una muestra de la antropología visual hecha desde adentro, respetando los tiempos rituales de la comunidad.': 'An evening gathering around incense and candles, documented by a film crew. An example of visual anthropology created from within, respecting the community’s ceremonial rhythms.',
+      'Poemario · 2022': 'Poetry book · 2022',
+      'Cambiar portada': 'Change cover',
+      '+ Portada': '+ Cover',
+      'Poesía comunitaria a dos voces (ISBN 978-612-49015-1-5) y audiolibro.': 'Community poetry in two voices (ISBN 978-612-49015-1-5), also available as an audiobook.',
+      'Perú · Ecuador · México': 'Peru · Ecuador · Mexico',
+      'Ver poemario →': 'View poetry book →',
+      'Delegación indígena ante Naciones Unidas': 'Indigenous delegation at the United Nations',
+      'Sede de la ONU · Abril de 2025': 'United Nations Headquarters · April 2025',
+      'Presencia colectiva junto a líderes y lideresas mayores en los salones de Naciones Unidas. La diplomacia de los pueblos llevando la voz territorial directamente a los foros multilaterales.': 'A collective presence alongside Indigenous elders in the halls of the United Nations. People’s diplomacy brings voices from the territory directly to multilateral forums.',
+      'Incidencia en el foro internacional': 'Advocacy at an international forum',
+      'Intervención desde el escaño de organizaciones de pueblos indígenas en sesión internacional. Traducción simultánea, argumentos jurídicos y presencia política con identidad propia.': 'Speaking from the seat of Indigenous peoples’ organizations at an international session, with simultaneous interpretation, legal arguments, and a political presence rooted in identity.',
+      'Poemario · 2024': 'Poetry book · 2024',
+      'Crónica poética (ISBN 978-9942-45-506-2). Prólogo de Andrés Madrid e ilustraciones de Aleka Medina y Vilmatraca.': 'Poetic chronicle (ISBN 978-9942-45-506-2). Foreword by Andrés Madrid, with illustrations by Aleka Medina and Vilmatraca.',
+      'Leído en Oxford · 2024': 'Read in Oxford · 2024',
+      'Proceso colaborativo · Agosto de 2025': 'Collaborative project · August 2025',
+      'Arquitectura comunitaria y memoria construida': 'Community architecture and built memory',
+      'Presentación de maqueta estructural junto a equipo interdisciplinario de investigación y diseño. Pensar el espacio colectivo como herramienta de autonomía, cuidado y permanencia territorial.': 'Presenting an architectural model with an interdisciplinary research and design team. Envisioning shared spaces as tools for autonomy, care, and a lasting relationship with the land.',
+      'París, Francia · Mayo de 2026': 'Paris, France · May 2026',
+      'XLIV Congreso Internacional LASA 2026': '44th LASA International Congress 2026',
+      'Junto a colegas e investigadores tras la mesa “The politics of rights in Ecuador: constitution and collective action”, donde se presentó la ponencia sobre justicia indígena y propiedad comunitaria en Quito.': 'With colleagues and researchers after the panel “The politics of rights in Ecuador: constitution and collective action,” where a paper on Indigenous justice and collective land rights in Quito was presented.',
+      'Encuentro andino · Agosto de 2026': 'Andean gathering · August 2026',
+      'Chakana floral al aire libre': 'Floral Chakana in the open air',
+      'Estrella de ocho puntas trazada con pétalos de rosa sobre la tierra verde frente a las montañas andinas. Geometría sagrada, reciprocidad y orientación cardinal en el espacio abierto.': 'An eight-pointed star formed from rose petals on green earth before the Andean mountains. Sacred geometry, reciprocity, and cardinal directions in an open landscape.',
+      'Encuentro comunitario · Octubre de 2026': 'Community gathering · October 2026',
+      'Pampamesa, semillas y tejido colectivo': 'Pampamesa, seeds, and collective bonds',
+      'Comuneras, comuneros, mayores y jóvenes reunidos alrededor de la mesa ceremonial de flores, granos y frutos. La fuerza organizativa que sostiene la memoria, el alimento y el porvenir común.': 'Community members, elders, and young people gather around a ceremonial table of flowers, grains, and fruit. Collective organizing sustains memory, nourishment, and a shared future.',
+      'Poesía, edición, jurisprudencia y testimonio': 'Poetry, publishing, jurisprudence, and testimony',
+      'Obra escrita, poemarios y compilaciones': 'Writing, poetry books, and compilations',
+      'Libro · 2024': 'Book · 2024',
+      'Movimiento Indígena y Campesino de Cotopaxi (MICC)': 'Indigenous and Peasant Movement of Cotopaxi (MICC)',
+      'Coeditor y compilador · junto a Nina Guamán Villa y Santiago González Toapanta': 'Co-editor and compiler · with Nina Guamán Villa and Santiago González Toapanta',
+      'Herramienta práctica y teórica nacida de la vida organizativa para fortalecer el ejercicio del derecho propio con enfoque crítico frente a las violencias de género. Articula el marco plurinacional, el debido proceso intercultural —del': 'A practical and theoretical resource rooted in community organizing, strengthening Indigenous law through a critical approach to gender-based violence. It brings together the plurinational framework and intercultural due process—from',
+      'willana': 'willana',
+      'al': 'to',
+      'katichina': 'katichina',
+      '—, mecanismos de coordinación y declinación de competencia, diez sentencias clave de la Corte Constitucional del Ecuador y un protocolo específico de atención sin revictimización para mujeres, niñez y adolescencia.': '—, coordination and jurisdictional deference mechanisms, 10 landmark Constitutional Court of Ecuador rulings, and a dedicated, non-revictimizing support protocol for women, children, and adolescents.',
+      'Capítulos': 'Chapters',
+      'Sentencias CC': 'Constitutional Court rulings',
+      'Anexos modelo': 'Model appendices',
+      'Crónica testimonial · Ambato': 'Testimonial narrative · Ambato',
+      'Escrita mediante el recurso de la primera persona a partir del testimonio directo de su madre, Yanera Constante. Reconstruye la búsqueda iniciada en 2010, las fallas estructurales de la Fiscalía y la lucha colectiva de Asfadec hasta la CIDH.': 'Written in the first person from the direct testimony of her mother, Yanera Constante. It reconstructs the search that began in 2010, systemic failures in the prosecutor’s office, and Asfadec’s collective struggle before the Inter-American Commission on Human Rights.',
+      'Autoría y edición narrativa · Darío Iza Pilaquinga': 'Written and edited by · Darío Iza Pilaquinga',
+      'Crónica testimonial · Quito': 'Testimonial narrative · Quito',
+      'Testimonio recogido y editado en primera persona desde la voz de su madre, Noemí Elizabeth Rodríguez Martínez. Documenta la investigación de 2012, los sesgos institucionales y los 2.249 días hasta la detención del principal sospechoso.': 'A first-person testimony collected and edited from the perspective of her mother, Noemí Elizabeth Rodríguez Martínez. It documents the 2012 investigation, institutional bias, and the 2,249 days before the lead suspect was arrested.',
+      'Recopilación y edición · Darío Iza Pilaquinga': 'Compiled and edited by · Darío Iza Pilaquinga',
+      'Poesía comunitaria · Coautoría a dos voces': 'Community poetry · Co-authored in two voices',
+      'Libros de poesía': 'Poetry books',
+      'Con Sarawi Andrango · 2022–2024': 'With Sarawi Andrango · 2022–2024',
+      'Almandino · 2022': 'Almandino · 2022',
+      'Cargar portada': 'Upload cover',
+      'Cambiar': 'Change',
+      'Almandino Editores · Perú': 'Almandino Editores · Peru',
+      'Libro de poesía escrito en diálogo a dos voces —como un': 'A poetry book written as a dialogue between two voices—a collective',
+      'nosotrxs': '“we”',
+      'colectivo (': ' (',
+      'jiwasa': 'jiwasa',
+      'Presentaciones y lecturas:': 'Presentations and readings:',
+      'FIL Quito, Casa de la Cultura Ecuatoriana (Sala Benjamín Carrión), FIL Cochabamba y Vicepresidencia de Bolivia (La Paz), FIL Zócalo CDMX (Foro Ernesto Cardenal), UNAM, UACM y Chiapas (2022).': 'FIL Quito, Casa de la Cultura Ecuatoriana (Benjamín Carrión Hall), FIL Cochabamba and the Bolivian Vice Presidency (La Paz), FIL Zócalo CDMX (Ernesto Cardenal Forum), UNAM, UACM, and Chiapas (2022).',
+      'Dep. Legal BNP: 2022-07656': 'BNP Legal Deposit: 2022-07656',
+      'Audiolibro': 'Audiobook',
+      'Quito · 2024': 'Quito · 2024',
+      'Crónica en verso · 2024': 'Verse chronicle · 2024',
+      'Quito, Ecuador': 'Quito, Ecuador',
+      'Levantamiento indígena y popular de junio de 2022': 'The Indigenous and popular uprising of June 2022',
+      'Crónica poética día a día del levantamiento de junio de 2022 —desde el corazón del Ilaló hasta las calles del sur de Quito y la Universidad Central—, tejida a dúo como dos rondadores (': 'A day-by-day poetic chronicle of the June 2022 uprising—from the heart of Ilaló to the streets of southern Quito and the Central University—woven together like a pair of',
+      'sicuris': 'sicuris',
+      ') junto a testimonios de participantes. Prólogo de Andrés Madrid (': '), alongside participants’ testimonies. Foreword by Andrés Madrid (',
+      '«La montaña anida una rebelión»': '“The mountain shelters a rebellion”',
+      '), ilustración de portada de Aleka Medina y caricaturas de Vilmatraca.': '), with cover art by Aleka Medina and caricatures by Vilmatraca.',
+      'Presentación destacada:': 'Featured presentation:',
+      'Lectura de poesía y presentación del libro en la Antigua Biblioteca del Instituto de Antropología Social y Cultural (ISCA), University of Oxford (abril de 2024).': 'Poetry reading and book presentation at the Old Library of the Institute of Social and Cultural Anthropology (ISCA), University of Oxford (April 2024).',
+      'Poesía social y memoria colectiva': 'Social poetry and collective memory',
+      'Trayectoria académica · 2024–2026': 'Academic work · 2024–2026',
+      'Alemania · Francia · Estados Unidos · Reino Unido': 'Germany · France · United States · United Kingdom',
+      '16 de junio de 2026': 'June 16, 2026',
+      'Berlín, Alemania': 'Berlin, Germany',
+      'Ponencia invitada': 'Invited talk',
+      'La lucha indígena y popular contra la derecha en Ecuador: derechos colectivos, naturaleza y criminalización social': 'Indigenous and popular resistance to the right in Ecuador: collective rights, nature, and the criminalization of social movements',
+      'Instituto de Estudios Latinoamericanos (Lateinamerika-Institut, LAI), Freie Universität Berlin, Sala 201': 'Institute for Latin American Studies (Lateinamerika-Institut, LAI), Freie Universität Berlin, Room 201',
+      '1 de junio de 2026': 'June 1, 2026',
+      'Montpellier, Francia': 'Montpellier, France',
+      'Conferencia magistral / Keynote': 'Keynote lecture',
+      'La Pachamama como titular de derechos – Pachamama as rights holder': 'Pachamama as a rights-holder',
+      '30 de mayo de 2026': 'May 30, 2026',
+      'París, Francia': 'Paris, France',
+      'Ponencia en mesa': 'Conference paper',
+      'Recuperar territorio en la ciudad: Justicia indígena y lucha por la propiedad comunitaria en Quito': 'Reclaiming territory in the city: Indigenous justice and the struggle for collective land rights in Quito',
+      'Con Sebastián Oviedo': 'With Sebastián Oviedo',
+      '22 de noviembre de 2024': 'November 22, 2024',
+      'Tampa, Florida, EE. UU.': 'Tampa, Florida, USA',
+      'Presentación oral': 'Oral presentation',
+      'Con V. Lincán (Universidad de la Patagonia / CONICET), M. Gupta (University of Oxford) y A. G. Dinamarca (University of Oxford)': 'With V. Lincán (Universidad de la Patagonia / CONICET), M. Gupta (University of Oxford), and A. G. Dinamarca (University of Oxford)',
+      '19 de abril de 2024': 'April 19, 2024',
+      'Oxford, Reino Unido': 'Oxford, United Kingdom',
+      'Conferencia': 'Conference',
+      'Quito, Ecuador · Antropología · Derechos colectivos · Comunicación estratégica': 'Quito, Ecuador · Anthropology · Collective rights · Strategic communications',
+      'Gestionar fotos': 'Manage photos',
+      'Archivo vinculado': 'Linked file',
+      'Fotografía anterior': 'Previous photo',
+      'Siguiente fotografía': 'Next photo',
+      'Cargar / reemplazar foto': 'Upload / replace photo',
+      'Cargar / cambiar portada': 'Upload / change cover',
+      'Trazos: Sí': 'Overlays: On',
+      'Trazos: No': 'Overlays: Off',
+      'Foto vinculada: Pampamesa, semillas y tejido colectivo': 'Photo linked: Pampamesa, seeds, and collective bonds',
+      'Portafolio cargado en modo seguro.': 'Portfolio loaded in safe mode.',
+      'Se desvincularon las fotografías y portadas de la vista local.': 'Photos and covers were unlinked from this local view.',
+      'No se detectaron archivos de imagen compatibles.': 'No compatible image files were found.',
+      'Se encontraron fotos ya vinculadas.': 'All photos are already linked.',
+      '(Ambato, 2010) y': '(Ambato, 2010) and',
+      'hermano kichwa de Pastaza,': 'Kichwa brother from Pastaza,',
+      'ellos pretenden que tu muerte sea eterna,': 'they want your death to last forever,',
+      'lo que no saben': 'what they do not know',
+      'es que nosotros los runas': 'is that we, the runas,',
+      'brotamos como las piedras en los ríos.»': 'rise like stones in the rivers.”',
+      'Se encontraron todas las fotos.': 'All photos were found.',
+      'Se vincularon correctamente las fotos.': 'Photos linked successfully.',
+      'No se pudo cargar esa imagen.': 'That image could not be loaded.',
+      'Biografía breve copiada al portapapeles.': 'Short bio copied to clipboard.',
+      'No se pudo copiar automáticamente.': 'Could not copy automatically.',
+      'No se pudo acceder al portapapeles en este entorno.': 'Clipboard access is unavailable in this environment.',
+      'No fue posible generar la descarga en este navegador.': 'Could not create the download in this browser.',
+      'Las fotos y portadas no viajan incrustadas dentro de la vista previa del chat; selecciona o arrastra aquí tus 10 fotografías documentales y las 2 portadas de tus poemarios (': 'Photos and book covers are not embedded in the chat preview; select or drop your 10 documentary photos and the 2 covers of your poetry books (',
+      'y': 'and',
+      ') para emparejarlas automáticamente. Al final pulsa': ') to match them automatically. Then click',
+      'para guardar un único archivo con todo integrado.': 'to save a single file with everything included.',
+      '12 / 12 imágenes': '12 / 12 images',
+      'Portada — Somos (2022)': 'Cover — Somos (2022)',
+      'Portada · portada_somos.jpg': 'Cover · portada_somos.jpg',
+      'Portada — Resistencia (2024)': 'Cover — Resistencia (2024)',
+      'Portada · portada_resistencia.jpg': 'Cover · portada_resistencia.jpg',
+      'Oxford, Reino Unido · Abril de 2024': 'Oxford, United Kingdom · April 2024',
+      'Sarawi Andrango & Darío Iza · Almandino Editores': 'Sarawi Andrango & Darío Iza · Almandino Editores',
+      'y como lava hicimos camino.': 'and like lava, we made our way.',
+      'De lejos ni de cerca': 'Neither from afar nor up close',
+      'nadie pudo contener': 'could anyone contain',
+      'nuestro brillo,': 'our brilliance,',
+      'ni negar nuestra digna marcha.': 'or deny our dignified march.',
+      'Se abrió la tierra': 'The earth opened',
+      'cuando nuestras voces': 'when our voices',
+      'y memoria retumbaron': 'and memory resounded',
+      'desde la boca de los volcanes,': 'from the mouths of volcanoes,',
+      'diciendo Kaypimi Kanchik': 'saying Kaypimi Kanchik',
+      'y en hilera enrumbamos': 'and in a line we set out toward',
+      'un mañana nuestro.»': 'a tomorrow of our own.”',
+      '«De pronto se abrió la tierra': '“Suddenly, the earth opened',
+      'Resistencia.': 'Resistencia.',
+      'Junio de 2022': 'June 2022',
+      'Sarawi Andrango & Darío Javier Iza': 'Sarawi Andrango & Darío Javier Iza',
+      'Sarawi Andrango & Darío Iza Pilaquinga': 'Sarawi Andrango & Darío Iza Pilaquinga',
+      ')— que enlaza los ciclos de siembra, la ternura, la corporalidad y la denuncia histórica de los pueblos. Primera edición de agosto de 2022 (tiraje: 500 ejemplares), con apuntes iniciales de César Antezana / Flavia Lima e ilustración de portada de Sayri Villa Maigua.': ')—which weaves together planting cycles, tenderness, embodiment, and the historical struggles of Indigenous peoples. First edition published in August 2022 (500 copies), with opening notes by César Antezana and Flavia Lima and cover art by Sayri Villa Maigua.',
+      'Oxford · 2024': 'Oxford · 2024',
+      'Society for Ethnobotany Annual Congress 2026, Université de Montpellier': 'Society for Ethnobotany Annual Congress 2026, University of Montpellier',
+      'Mesa “The politics of rights in Ecuador: constitution and collective action”, XLIV International Congress LASA2026: Republic and Revolution': 'Panel: “The politics of rights in Ecuador: constitution and collective action,” 44th LASA International Congress 2026: Republic and Revolution',
+      'American Anthropological Association (AAA) Annual Meeting': 'American Anthropological Association (AAA) Annual Meeting',
+      'Plurinationality from below. Contributions of collective subjects as an alternative to the advance of Neoliberalism. Engaging the political potential of Indigenous ontologies in neoliberal times': 'Plurinationality from below: Collective subjects as an alternative to the advance of neoliberalism. Engaging the political potential of Indigenous ontologies in neoliberal times',
+      'Plurinationality from below. Collective subjects as an alternative to the advance of neoliberalism': 'Plurinationality from below: Collective subjects as an alternative to the advance of neoliberalism',
+      'Mesa “Indigenous political ontologies: autonomy in neoliberal times”, Critical Indigenous Studies Network Conference, TORCH, St. Anne’s College, University of Oxford': 'Panel: “Indigenous political ontologies: autonomy in neoliberal times,” Critical Indigenous Studies Network Conference, TORCH, St Anne’s College, University of Oxford',
+      'Cambiar portada': 'Change cover',
+      'Cargar portada': 'Upload cover',
+      'Agregar foto': 'Add photo',
+      'No se encontraron archivos locales junto al HTML. Usa “Seleccionar fotos”.': 'No local image files were found next to the HTML file. Use “Select photos.”',
+      'Todas las fotografías cargadas ya están vinculadas.': 'All selected photos are already linked.',
+      'Trazos simbólicos activados.': 'Symbolic overlays turned on.',
+      'Fotografías mostradas sin superposiciones.': 'Photos are now shown without overlays.',
+      'Se descargó sin fotos (0/12). Primero pulsa “Seleccionar fotos” y luego vuelve a descargar.': 'Downloaded without photos (0/12). Select your photos first, then download again.',
+      'Versión final descargada con 0 imágenes incrustadas.': 'Final version downloaded with no embedded images.',
+      'Todas las fotografías cargadas ya están vinculadas.': 'All selected photos are already linked.',
+      'Se encontraron fotos ya vinculadas.': 'All photos are already linked.'
+    };
+    const SPANISH = Object.fromEntries(Object.entries(ENGLISH).map(([es, en]) => [en, es]));
+    let currentLanguage = document.documentElement.lang === 'en' ? 'en' : 'es';
     let currentFilter = 'todos';
     let activeModalItemId = null;
     let pendingSingleUploadId = null;
@@ -2054,14 +2328,85 @@
     let toastTimer = null;
     let bannerDismissed = false;
 
+    function t(text) {
+      if (currentLanguage === 'es') return text;
+      return ENGLISH[text] || text;
+    }
+
+    function translateTextTree(root) {
+      const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+      let node;
+      while ((node = walker.nextNode())) {
+        if (node.parentElement?.closest('script, style')) continue;
+        const value = node.nodeValue || '';
+        const trimmed = value.trim();
+        const translated = currentLanguage === 'en' ? ENGLISH[trimmed] : SPANISH[trimmed];
+        if (translated) {
+          node.nodeValue = value.replace(trimmed, translated);
+        }
+      }
+    }
+
+    function translateAttributes(root) {
+      root.querySelectorAll('[alt], [title], [aria-label]').forEach((element) => {
+        for (const attribute of ['alt', 'title', 'aria-label']) {
+          const value = element.getAttribute(attribute);
+          const translated = currentLanguage === 'en' ? ENGLISH[value] : SPANISH[value];
+          if (translated) element.setAttribute(attribute, translated);
+        }
+      });
+    }
+
+    function translatePage(language) {
+      currentLanguage = language === 'en' ? 'en' : 'es';
+      document.documentElement.lang = currentLanguage;
+      document.title = t('Darío Javier Iza Pilaquinga — Portafolio Editorial');
+      renderGallery(currentFilter);
+      renderChecklist();
+      renderLectures();
+      translateTextTree(document.body);
+      syncHeroVisual();
+      syncPoetryCovers();
+      updatePhotoCounters();
+      if (activeModalItemId) refreshLightboxMedia(activeModalItemId);
+      translateTextTree(document.body);
+      translateAttributes(document);
+      const languageButton = document.getElementById('btn-language');
+      if (languageButton) {
+        languageButton.textContent = currentLanguage === 'en' ? 'Español' : 'English';
+        languageButton.setAttribute('aria-label', currentLanguage === 'en' ? 'Cambiar a español' : 'Switch to English');
+        languageButton.title = languageButton.getAttribute('aria-label');
+      }
+      try {
+        localStorage.setItem('darioPortfolioLanguage', currentLanguage);
+      } catch (err) {
+        // The selected language still applies for this visit if storage is unavailable.
+      }
+    }
+
     function showToast(message) {
       const toast = document.getElementById('toast');
       const text = document.getElementById('toast-text');
       if (!toast || !text) return;
-      text.textContent = message;
+      text.textContent = translateMessage(message);
       toast.classList.add('is-visible');
       if (toastTimer) clearTimeout(toastTimer);
       toastTimer = setTimeout(() => toast.classList.remove('is-visible'), 3600);
+    }
+
+    function translateMessage(message) {
+      if (currentLanguage !== 'en') return message;
+      const linked = message.match(/^Se vincularon (\d+) fotografía(s?) correctamente\.$/);
+      if (linked) return `${linked[1]} photo${linked[1] === '1' ? '' : 's'} linked successfully.`;
+      const found = message.match(/^Se encontraron (\d+) foto(s?) en la misma carpeta\.$/);
+      if (found) return `Found ${found[1]} photo${found[1] === '1' ? '' : 's'} in the same folder.`;
+      const onePhoto = message.match(/^Foto vinculada: (.+)$/);
+      if (onePhoto) return `Photo linked: ${t(onePhoto[1])}`;
+      const oneCover = message.match(/^Portada vinculada: (.+)$/);
+      if (oneCover) return `Cover linked: ${t(oneCover[1])}`;
+      const download = message.match(/^Versión final descargada con (\d+) imagen(es)? incrustada(s?)\.$/);
+      if (download) return `Final version downloaded with ${download[1]} embedded image${download[1] === '1' ? '' : 's'}.`;
+      return t(message);
     }
 
     function openDB() {
@@ -2394,7 +2739,7 @@
           }
         }
         if (badge) badge.classList.toggle('hidden', !src);
-        if (btn) btn.textContent = src ? 'Cambiar portada' : 'Cargar portada';
+        if (btn) btn.textContent = t(src ? 'Cambiar portada' : 'Cargar portada');
       });
     }
 
@@ -2457,7 +2802,7 @@
                   <div class="flex items-center justify-between gap-2">
                     <span class="font-mono-ed text-[9.5px] uppercase tracking-[0.15em] rounded-full px-3 py-1 bg-vermilion text-paper">Poemario · 2022</span>
                     <button type="button" data-action="upload-single" data-id="portada-somos" class="no-print font-mono-ed text-[9px] uppercase tracking-[0.12em] text-ink-soft hover:text-vermilion transition-colors cursor-pointer">
-                      ${somosSrc ? 'Cambiar portada' : '+ Portada'}
+                      ${somosSrc ? t('Cambiar portada') : t('+ Portada')}
                     </button>
                   </div>
                   <div class="flex gap-4 items-start">
@@ -2515,7 +2860,7 @@
                   <div class="flex items-center justify-between gap-2">
                     <span class="font-mono-ed text-[9.5px] uppercase tracking-[0.15em] rounded-full px-3 py-1" style="border: 1px solid rgba(243, 213, 141, 0.55); color: #f3d58d;">Poemario · 2024</span>
                     <button type="button" data-action="upload-single" data-id="portada-resistencia" class="no-print font-mono-ed text-[9px] uppercase tracking-[0.12em] hover:underline cursor-pointer" style="color: #f3d58d;">
-                      ${resSrc ? 'Cambiar portada' : '+ Portada'}
+                      ${resSrc ? t('Cambiar portada') : t('+ Portada')}
                     </button>
                   </div>
                   <div class="flex gap-4 items-start">
@@ -2557,27 +2902,27 @@
             <article class="mixed-card print-break rounded-2xl border border-line bg-paper-card overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-xl transition-shadow duration-500">
               <div class="relative aspect-[4/3] bg-paper-dark overflow-hidden cursor-pointer" data-action="open-lightbox" data-id="${item.id}">
                 ${hasPhoto
-                  ? `<img src="${escapeHtml(src)}" alt="${escapeHtml(item.title)}" class="editorial-photo" style="object-position: ${pos};" data-gallery-img="${item.id}" loading="lazy" decoding="async">
+                  ? `<img src="${escapeHtml(src)}" alt="${escapeHtml(t(item.title))}" class="editorial-photo" style="object-position: ${pos};" data-gallery-img="${item.id}" loading="lazy" decoding="async">
                      ${getOverlaySVG(item.svgType)}`
                   : `<div class="absolute inset-0 z-10 flex flex-col items-center justify-center p-5 text-center bg-paper-dark">
                        ${getFallbackSVG(item.svgType)}
-                       <p class="font-serif-ed text-lg font-medium text-ink leading-snug max-w-[92%]">${escapeHtml(item.title)}</p>
+                       <p class="font-serif-ed text-lg font-medium text-ink leading-snug max-w-[92%]">${escapeHtml(t(item.title))}</p>
                        <p class="font-mono-ed text-[9px] text-ink-soft mt-1 break-all">${escapeHtml(item.filename)}</p>
                        <button type="button" data-action="upload-single" data-id="${item.id}" class="no-print mt-3 rounded-full bg-ink text-paper hover:bg-vermilion px-3.5 py-1.5 font-mono-ed text-[9px] uppercase tracking-[0.14em] transition-colors cursor-pointer">
-                         Agregar foto
+                         ${t('Agregar esta foto')}
                        </button>
                      </div>`
                 }
                 <span class="absolute top-3 left-3 z-20 rounded-full bg-paper/95 backdrop-blur-sm border border-line px-3 py-1 font-mono-ed text-[9px] uppercase tracking-[0.12em] text-ink">
-                  ${escapeHtml(item.categoryLabel)}
+                  ${escapeHtml(t(item.categoryLabel))}
                 </span>
               </div>
 
               <div class="p-6 flex flex-col flex-1 justify-between gap-4">
                 <div class="space-y-2">
-                  <p class="font-mono-ed text-[10px] uppercase tracking-wider text-ochre">${escapeHtml(item.meta)}</p>
-                  <h3 class="font-serif-ed text-2xl font-medium text-ink leading-snug">${escapeHtml(item.title)}</h3>
-                  <p class="text-sm text-ink-soft font-light leading-relaxed clamp-3">${escapeHtml(item.desc)}</p>
+                  <p class="font-mono-ed text-[10px] uppercase tracking-wider text-ochre">${escapeHtml(t(item.meta))}</p>
+                  <h3 class="font-serif-ed text-2xl font-medium text-ink leading-snug">${escapeHtml(t(item.title))}</h3>
+                  <p class="text-sm text-ink-soft font-light leading-relaxed clamp-3">${escapeHtml(t(item.desc))}</p>
                 </div>
                 <div class="pt-3 border-t border-line flex items-center justify-between gap-2">
                   <span class="font-mono-ed text-[9.5px] text-ink-soft truncate max-w-[62%]" title="${escapeHtml(item.filename)}">${escapeHtml(item.filename)}</span>
@@ -2590,6 +2935,8 @@
           `;
         })
         .join('');
+      translateTextTree(grid);
+      translateAttributes(grid);
     }
 
     function renderChecklist() {
@@ -2604,12 +2951,14 @@
               ${linked ? '✓' : idx + 1}
             </span>
             <span class="min-w-0">
-              <span class="block text-[11px] font-medium text-ink truncate">${escapeHtml(item.title)}</span>
-              <span class="block font-mono-ed text-[8.5px] text-ink-soft truncate">${isCover ? 'Portada · ' : ''}${escapeHtml(item.filename)}</span>
+              <span class="block text-[11px] font-medium text-ink truncate">${escapeHtml(t(item.title))}</span>
+              <span class="block font-mono-ed text-[8.5px] text-ink-soft truncate">${isCover ? t('Portada · ') : ''}${escapeHtml(item.filename)}</span>
             </span>
           </button>
         `;
       }).join('');
+      translateTextTree(container);
+      translateAttributes(container);
     }
 
     function renderLectures() {
@@ -2619,21 +2968,22 @@
         <article class="print-break py-7 grid grid-cols-1 md:grid-cols-12 gap-4 items-baseline">
           <div class="md:col-span-3 space-y-1">
             <p class="font-serif-ed text-3xl font-medium text-vermilion leading-none">${escapeHtml(lec.year)}</p>
-            <p class="font-mono-ed text-[10px] uppercase tracking-wider text-ink-soft">${escapeHtml(lec.date)}</p>
-            <p class="font-mono-ed text-[10px] text-ochre">${escapeHtml(lec.city)}</p>
+            <p class="font-mono-ed text-[10px] uppercase tracking-wider text-ink-soft">${escapeHtml(t(lec.date))}</p>
+            <p class="font-mono-ed text-[10px] text-ochre">${escapeHtml(t(lec.city))}</p>
           </div>
           <div class="md:col-span-9 space-y-2">
             <span class="inline-block rounded-full border border-line bg-paper-card px-3 py-0.5 font-mono-ed text-[9.5px] uppercase tracking-[0.13em] text-ink-soft">
-              ${escapeHtml(lec.type)}
+              ${escapeHtml(t(lec.type))}
             </span>
             <h3 class="font-serif-ed text-2xl sm:text-[1.75rem] font-medium text-ink leading-snug">
-              ${escapeHtml(lec.title)}
+              ${escapeHtml(t(lec.title))}
             </h3>
-            <p class="text-sm text-ink-soft font-light leading-relaxed">${escapeHtml(lec.venue)}</p>
-            ${lec.coauthors ? `<p class="font-mono-ed text-[10.5px] text-moss">${escapeHtml(lec.coauthors)}</p>` : ''}
+            <p class="text-sm text-ink-soft font-light leading-relaxed">${escapeHtml(t(lec.venue))}</p>
+            ${lec.coauthors ? `<p class="font-mono-ed text-[10.5px] text-moss">${escapeHtml(t(lec.coauthors))}</p>` : ''}
           </div>
         </article>
       `).join('');
+      translateTextTree(list);
     }
 
     function updatePhotoCounters() {
@@ -2644,7 +2994,7 @@
       const bar = document.getElementById('drawer-progress-bar');
       const banner = document.getElementById('missing-photos-banner');
       if (navCount) navCount.textContent = `${count}/${PHOTO_ITEMS.length}`;
-      if (drawerCount) drawerCount.textContent = `${count} / ${PHOTO_ITEMS.length} imágenes`;
+      if (drawerCount) drawerCount.textContent = `${count} / ${PHOTO_ITEMS.length} ${t('imágenes')}`;
       if (bar) bar.style.width = `${pct}%`;
       if (banner) {
         banner.classList.toggle('hidden', count > 0 || bannerDismissed);
@@ -2665,21 +3015,21 @@
       const fbFile = document.getElementById('modal-fallback-file');
       const slot = document.getElementById('modal-svg-slot');
 
-      document.getElementById('modal-category').textContent = item.categoryLabel;
-      document.getElementById('modal-meta').textContent = item.meta;
-      document.getElementById('modal-title').textContent = item.title;
-      document.getElementById('modal-desc').textContent = item.desc;
+      document.getElementById('modal-category').textContent = t(item.categoryLabel);
+      document.getElementById('modal-meta').textContent = t(item.meta);
+      document.getElementById('modal-title').textContent = t(item.title);
+      document.getElementById('modal-desc').textContent = t(item.desc);
       document.getElementById('modal-filename').textContent = item.filename;
 
       const src = loadedSources[item.id];
       const uploadBtn = document.getElementById('modal-btn-upload');
       if (uploadBtn) {
-        uploadBtn.textContent = item.isBookCover ? 'Cargar / cambiar portada' : 'Cargar / reemplazar foto';
+        uploadBtn.textContent = t(item.isBookCover ? 'Cargar / cambiar portada' : 'Cargar / reemplazar foto');
       }
 
       if (src) {
         img.src = src;
-        img.alt = item.title;
+        img.alt = t(item.title);
         img.style.objectPosition = item.pos || '50% 30%';
         img.style.objectFit = item.isBookCover ? 'contain' : 'cover';
         img.classList.toggle('p-4', Boolean(item.isBookCover));
@@ -2695,7 +3045,7 @@
         slot.innerHTML = '';
         fb.classList.remove('hidden');
         fbSvg.innerHTML = getFallbackSVG(item.svgType);
-        fbTitle.textContent = item.title;
+        fbTitle.textContent = t(item.title);
         fbFile.textContent = item.filename;
       }
     }
@@ -2746,8 +3096,8 @@
       const dot = document.getElementById('overlay-dot');
       const modalBtn = document.getElementById('modal-btn-toggle-svg');
       if (dot) dot.className = overlaysVisible ? 'w-2 h-2 rounded-full bg-vermilion' : 'w-2 h-2 rounded-full bg-ink/25';
-      if (modalBtn) modalBtn.textContent = overlaysVisible ? 'Trazos: Sí' : 'Trazos: No';
-      showToast(overlaysVisible ? 'Trazos simbólicos activados.' : 'Fotografías mostradas sin superposiciones.');
+      if (modalBtn) modalBtn.textContent = t(overlaysVisible ? 'Trazos: Sí' : 'Trazos: No');
+      showToast(overlaysVisible ? t('Trazos simbólicos activados.') : t('Fotografías mostradas sin superposiciones.'));
     }
 
     function triggerSingleUpload(itemId) {
@@ -2760,8 +3110,9 @@
     }
 
     function copyShortBio() {
-      const bio =
-        'Darío Javier Iza Pilaquinga — Antropólogo, poeta, editor e investigador vinculado al Pueblo Kitu Kara y la Universidad Amawtay Wasi (Quito, Ecuador). Especialista en derechos colectivos, pluralismo jurídico, justicia indígena con perspectiva de género, antropología visual y comunicación estratégica. Coautor de los poemarios Somos (Almandino Editores, 2022) y Resistencia. Levantamiento indígena y popular de junio de 2022 (2024), coeditor del Manual de Justicia Indígena con Perspectiva de Género (MICC, 2024) y conferencista en Oxford, LASA París, Montpellier, Tampa (AAA) y Freie Universität Berlin.';
+      const bio = currentLanguage === 'en'
+        ? 'Darío Javier Iza Pilaquinga — Anthropologist, poet, editor, and researcher connected to the Kitu Kara People and Amawtay Wasi University in Quito, Ecuador. His work focuses on collective rights, legal pluralism, Indigenous justice with a gender perspective, visual anthropology, and strategic communications. He co-authored the poetry books Somos (Almandino Editores, 2022) and Resistencia: The Indigenous and Popular Uprising of June 2022 (2024), co-edited the Indigenous Justice Handbook with a Gender Perspective (MICC, 2024), and has presented his work in Oxford, Paris (LASA), Montpellier, Tampa (AAA), and at Freie Universität Berlin.'
+        : 'Darío Javier Iza Pilaquinga — Antropólogo, poeta, editor e investigador vinculado al Pueblo Kitu Kara y la Universidad Amawtay Wasi (Quito, Ecuador). Especialista en derechos colectivos, pluralismo jurídico, justicia indígena con perspectiva de género, antropología visual y comunicación estratégica. Coautor de los poemarios Somos (Almandino Editores, 2022) y Resistencia. Levantamiento indígena y popular de junio de 2022 (2024), coeditor del Manual de Justicia Indígena con Perspectiva de Género (MICC, 2024) y conferencista en Oxford, LASA París, Montpellier, Tampa (AAA) y Freie Universität Berlin.';
       try {
         const area = document.createElement('textarea');
         area.value = bio;
@@ -2881,6 +3232,9 @@
     // =========================================================================
     function bindEvents() {
       // Botones del header y footer
+      document.getElementById('btn-language')?.addEventListener('click', () => {
+        translatePage(currentLanguage === 'es' ? 'en' : 'es');
+      });
       document.getElementById('btn-toggle-drawer')?.addEventListener('click', () => toggleDrawer());
       document.getElementById('btn-close-drawer')?.addEventListener('click', () => toggleDrawer(false));
       document.getElementById('btn-footer-drawer')?.addEventListener('click', () => {
@@ -3155,6 +3509,14 @@
         renderChecklist();
         updatePhotoCounters();
         bindEvents();
+        let savedLanguage = currentLanguage;
+        try {
+          const storedLanguage = localStorage.getItem('darioPortfolioLanguage');
+          if (storedLanguage === 'en' || storedLanguage === 'es') savedLanguage = storedLanguage;
+        } catch (err) {
+          // Keep Spanish as the default when browser storage is unavailable.
+        }
+        if (savedLanguage !== 'es') translatePage(savedLanguage);
 
         // 3. Cargar fotos guardadas en IndexedDB si el entorno lo permite
         await loadPhotosFromDB();
