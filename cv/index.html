@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Currículum profesional de Darío Javier Iza Pilaquinga: consultoría, derechos colectivos, derechos de la naturaleza, investigación aplicada y antropología visual.">
+  <meta name="theme-color" content="#f5f1e8">
+  <title>Darío Javier Iza Pilaquinga — CV profesional</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%239b2c2c'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f5f1e8;
+      --paper-dark: #e9e2d3;
+      --card: #faf7f2;
+      --ink: #161513;
+      --muted: #4e4a43;
+      --red: #9b2c2c;
+      --gold: #a67c3b;
+      --green: #2f483e;
+      --line: rgba(22, 21, 19, .14);
+      --blue: #1d4b63;
+      --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+      --sans: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 100px; background: var(--paper); color: var(--ink); }
+    body {
+      margin: 0;
+      font: 16px/1.65 var(--sans);
+      background-color: var(--paper);
+      background-image: radial-gradient(rgba(22,21,19,.025) 1px, transparent 0), radial-gradient(rgba(166,124,59,.03) 1px, transparent 0);
+      background-size: 32px 32px;
+      background-position: 0 0, 16px 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    button { font: inherit; }
+    .topbar {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(250,247,242,.96); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner { max-width: 1240px; margin: auto; padding: 10px 24px; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; min-width: max-content; text-decoration: none; }
+    .brand-mark { color: var(--red); font-size: 28px; line-height: 1; }
+    .brand-name { font: 600 17px/1.15 var(--serif); letter-spacing: -.02em; }
+    .brand-sub { font: 9px/1.4 var(--mono); color: var(--muted); text-transform: uppercase; letter-spacing: .11em; }
+    .nav { display: flex; align-items: center; justify-content: center; gap: 18px; }
+    .nav a { color: var(--muted); font: 10px/1.4 var(--mono); letter-spacing: .08em; text-decoration: none; text-transform: uppercase; white-space: nowrap; }
+    .nav a:hover, .nav a:focus-visible { color: var(--red); }
+    .actions { display: flex; gap: 7px; flex-shrink: 0; }
+    .button {
+      appearance: none; border: 1px solid var(--line); border-radius: 999px; padding: 8px 12px;
+      color: var(--ink); background: var(--card); text-decoration: none; cursor: pointer;
+      font: 10px/1.3 var(--mono); letter-spacing: .04em; white-space: nowrap;
+    }
+    .button:hover, .button:focus-visible { border-color: var(--ink); }
+    .button.primary { color: var(--paper); background: var(--ink); border-color: var(--ink); }
+    .button.primary:hover, .button.primary:focus-visible { background: var(--red); border-color: var(--red); }
+    main { max-width: 1120px; margin: 0 auto; padding: 38px 24px 72px; }
+    .hero {
+      padding: clamp(28px, 5vw, 54px); border-radius: 24px; color: var(--paper);
+      background: var(--blue); box-shadow: 0 22px 56px rgba(22,21,19,.12);
+    }
+    .eyebrow { margin: 0 0 8px; color: var(--gold); font: 10px/1.5 var(--mono); letter-spacing: .16em; text-transform: uppercase; }
+    h1 { margin: 0; font: 600 clamp(38px, 6vw, 68px)/.98 var(--serif); letter-spacing: -.035em; }
+    .hero-title { max-width: 850px; margin: 16px 0 8px; color: #f3d58d; font-size: clamp(20px, 2.8vw, 28px); line-height: 1.25; }
+    .hero-summary { max-width: 800px; margin: 0; color: rgba(245,241,232,.88); }
+    .hero-contact { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 26px; color: rgba(245,241,232,.9); font-size: 13px; }
+    .hero-contact a { text-underline-offset: 3px; }
+    .hero-contact a:hover { color: #f3d58d; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 24px; }
+    .hero .button { color: var(--paper); border-color: rgba(245,241,232,.3); background: transparent; }
+    .hero .button.primary { color: var(--ink); background: #f3d58d; border-color: #f3d58d; }
+    .hero .button:hover { border-color: var(--paper); }
+    .section { margin-top: 54px; scroll-margin-top: 94px; }
+    .section-head { display: flex; align-items: end; justify-content: space-between; gap: 20px; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 2px solid var(--blue); }
+    .section-kicker { margin: 0 0 3px; color: var(--red); font: 9px/1.5 var(--mono); text-transform: uppercase; letter-spacing: .15em; }
+    h2 { margin: 0; font: 600 clamp(30px,4vw,42px)/1.05 var(--serif); letter-spacing: -.02em; }
+    h3 { margin: 0; font-size: 16px; line-height: 1.4; }
+    h4 { margin: 0; font-size: 14px; line-height: 1.45; }
+    p { margin: 0 0 12px; }
+    .lead { max-width: 940px; color: var(--muted); font-size: 16px; }
+    .grid { display: grid; gap: 14px; }
+    .expertise-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .card { padding: 20px; border: 1px solid var(--line); border-radius: 15px; background: var(--card); }
+    .expertise-card h3 { margin-bottom: 7px; color: var(--blue); font: 600 21px/1.15 var(--serif); }
+    .expertise-card p, .muted { margin-bottom: 0; color: var(--muted); font-size: 13px; }
+    .education-list, .milestone-list, .experience-list { display: grid; gap: 12px; }
+    .education-card { border-left: 3px solid var(--gold); }
+    .meta { margin: 5px 0 10px; color: var(--muted); font-size: 12px; font-style: italic; }
+    .milestone-card { border-left: 3px solid var(--red); }
+    .milestone-card h3 { color: var(--blue); }
+    .milestone-card p { margin: 8px 0 0; color: var(--muted); font-size: 13px; }
+    .experience-card { padding: 20px 22px; }
+    .experience-card h3 { color: var(--blue); }
+    .experience-card ul { margin: 10px 0 0; padding-left: 20px; color: var(--muted); font-size: 13px; }
+    .experience-card li { margin: 5px 0; padding-left: 3px; }
+    .catalog { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; }
+    .book { min-width: 0; padding: 16px; border: 1px solid var(--line); border-radius: 13px; background: var(--card); }
+    .book-number { display: inline-block; margin-bottom: 7px; color: var(--red); font: 10px var(--mono); }
+    .book h3 { font: 600 18px/1.2 var(--serif); }
+    .book p { margin: 7px 0 0; color: var(--muted); font-size: 12px; overflow-wrap: anywhere; }
+    .publication-list { display: grid; gap: 11px; }
+    .publication { padding: 0 0 11px; border-bottom: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+    .publication strong { color: var(--ink); }
+    .publication a { color: var(--red); overflow-wrap: anywhere; }
+    .skills-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .skill-row { display: grid; grid-template-columns: minmax(140px,.65fr) 1.5fr; gap: 18px; padding: 15px 17px; border-bottom: 1px solid var(--line); background: var(--card); }
+    .skill-row:nth-child(even) { background: rgba(233,226,211,.55); }
+    .skill-row strong { color: var(--blue); font-size: 13px; }
+    .skill-row span { color: var(--muted); font-size: 13px; }
+    .references { grid-template-columns: repeat(3,minmax(0,1fr)); }
+    .reference h3 { margin-bottom: 5px; color: var(--blue); font-size: 14px; }
+    .reference p { margin: 4px 0; color: var(--muted); font-size: 12px; overflow-wrap: anywhere; }
+    footer { max-width: 1120px; margin: auto; padding: 0 24px 35px; color: var(--muted); font: 10px/1.6 var(--mono); }
+    .footer-inner { display: flex; justify-content: space-between; gap: 15px; padding-top: 15px; border-top: 1px solid var(--line); }
+    :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+    @media (max-width: 960px) {
+      .topbar-inner { flex-wrap: wrap; padding: 10px 18px; }
+      .brand { margin-right: auto; }
+      .nav { order: 3; width: 100%; justify-content: flex-start; overflow-x: auto; padding: 4px 0 2px; }
+      main { padding: 26px 18px 56px; }
+    }
+    @media (max-width: 620px) {
+      html { scroll-padding-top: 132px; }
+      .topbar-inner { gap: 8px; padding: 8px 12px; }
+      .brand-mark { font-size: 24px; }
+      .brand-name { font-size: 15px; }
+      .brand-sub { font-size: 8px; }
+      .actions { gap: 5px; }
+      .button { padding: 8px 9px; font-size: 9px; }
+      .nav { gap: 16px; }
+      main { padding: 20px 13px 42px; }
+      .hero { padding: 27px 21px; border-radius: 18px; }
+      .hero-contact { display: grid; gap: 6px; }
+      .section { margin-top: 42px; }
+      .section-head { align-items: start; }
+      .expertise-grid, .catalog, .skills-grid, .references { grid-template-columns: 1fr; }
+      .skill-row { grid-template-columns: 1fr; gap: 4px; }
+      .experience-card, .card { padding: 17px; }
+      footer { padding: 0 14px 24px; }
+      .footer-inner { flex-direction: column; }
+    }
+    @media print {
+      @page { margin: 15mm 13mm; }
+      body { background: white; font-size: 10pt; }
+      .topbar, .no-print, .hero-actions { display: none !important; }
+      main { max-width: none; padding: 0; }
+      .hero { padding: 24px; border-radius: 0; box-shadow: none; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .section { margin-top: 26px; }
+      .card, .book, .skill-row { break-inside: avoid; box-shadow: none; }
+      .section-head { break-after: avoid; }
+      a { text-decoration: none; }
+      footer { max-width: none; padding: 22px 0 0; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar no-print">
+    <div class="topbar-inner">
+      <a class="brand" href="#inicio" aria-label="Darío Iza Pilaquinga — inicio">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span><span class="brand-name">Darío Iza Pilaquinga</span><br><span class="brand-sub" data-i18n="Archivo & portafolio profesional">Archivo &amp; portafolio profesional</span></span>
+      </a>
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="#perfil" data-i18n="Perfil">Perfil</a>
+        <a href="#hitos" data-i18n="Hitos">Hitos</a>
+        <a href="#experiencia" data-i18n="Experiencia">Experiencia</a>
+        <a href="#publicaciones" data-i18n="Publicaciones">Publicaciones</a>
+        <a href="#formacion" data-i18n="Formación">Formación</a>
+      </nav>
+      <div class="actions">
+        <button class="button" id="language-toggle" type="button" aria-label="Switch to English">English</button>
+        <button class="button primary" id="print-button" type="button" data-i18n="Guardar PDF">Guardar PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero" aria-labelledby="page-title">
+      <p class="eyebrow" data-i18n="Currículum vitae · Consultoría e investigación">Currículum vitae · Consultoría e investigación</p>
+      <h1 id="page-title">Darío Javier<br>Iza Pilaquinga</h1>
+      <p class="hero-title" data-i18n="Consultor en Derechos Colectivos, Derechos de la Naturaleza, Soberanía Alimentaria e Investigación Aplicada">Consultor en Derechos Colectivos, Derechos de la Naturaleza, Soberanía Alimentaria e Investigación Aplicada</p>
+      <p class="hero-summary" data-i18n="Comunicador comunitario · Máster de Investigación en Antropología Visual · Presidente del Consejo de Gobierno del Pueblo Kitu Kara">Comunicador comunitario · Máster de Investigación en Antropología Visual · Presidente del Consejo de Gobierno del Pueblo Kitu Kara</p>
+      <div class="hero-contact">
+        <span data-i18n="Quito, Ecuador · Comunidad Ancestral La Toglla, Guangopolo">Quito, Ecuador · Comunidad Ancestral La Toglla, Guangopolo</span>
+        <a href="tel:+593979298184">+593 97 929 8184</a>
+        <a href="mailto:daroizap@gmail.com">daroizap@gmail.com</a>
+        <span data-i18n="Nacionalidad Kichwa · Pueblo Kitu Kara">Nacionalidad Kichwa · Pueblo Kitu Kara</span>
+        <a href="https://www.facebook.com/dario.izap/" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
+        <a href="https://www.instagram.com/darioizap/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+      </div>
+      <div class="hero-actions no-print">
+        <a class="button primary" href="#experiencia" data-i18n="Ver trayectoria profesional">Ver trayectoria profesional</a>
+        <a class="button" href="https://daroizap.github.io/portafolio-dario-iza/" data-i18n="Volver al portafolio visual">Volver al portafolio visual</a>
+      </div>
+    </section>
+
+    <section class="section" id="perfil">
+      <div class="section-head"><div><p class="section-kicker" data-i18n="01 · Perfil profesional">01 · Perfil profesional</p><h2 data-i18n="Derechos, territorio y memoria">Derechos, territorio y memoria</h2></div></div>
+      <p class="lead" data-i18n="Comunicador comunitario y Máster de Investigación en Antropología Visual por FLACSO Ecuador, con más de doce años de experiencia en investigación cualitativa, gestión de proyectos, articulación multiactor, litigio estratégico y exigibilidad de derechos junto a comunas, comunidades, pueblos y nacionalidades de la Sierra y la Amazonía ecuatoriana. Es Presidente del Consejo de Gobierno del Pueblo Kitu Kara y comunero de la Comunidad Ancestral La Toglla.">Comunicador comunitario y Máster de Investigación en Antropología Visual por FLACSO Ecuador, con más de doce años de experiencia en investigación cualitativa, gestión de proyectos, articulación multiactor, litigio estratégico y exigibilidad de derechos junto a comunas, comunidades, pueblos y nacionalidades de la Sierra y la Amazonía ecuatoriana. Es Presidente del Consejo de Gobierno del Pueblo Kitu Kara y comunero de la Comunidad Ancestral La Toglla.</p>
+      <p class="lead" data-i18n="Ha coordinado equipos consultores multidisciplinarios; procesos participativos de mandatos y reglamentos propios con nacionalidades amazónicas Sapara, Shiwiar y Waorani; proyectos de restauración ecológica y adaptación climática comunitaria; y programas de Soberanía Alimentaria (SOBAL) y DHANA con apoyo de la Unión Europea y la cooperación internacional. Como director editorial académico, coordinó 11 obras con ISBN-13 y procesos de salvaguardia de archivos históricos con FLACSO. Su trabajo ha contribuido a acuerdos normativos municipales y precedentes judiciales sobre pluralismo jurídico, propiedad colectiva y Derechos de la Naturaleza.">Ha coordinado equipos consultores multidisciplinarios; procesos participativos de mandatos y reglamentos propios con nacionalidades amazónicas Sapara, Shiwiar y Waorani; proyectos de restauración ecológica y adaptación climática comunitaria; y programas de Soberanía Alimentaria (SOBAL) y DHANA con apoyo de la Unión Europea y la cooperación internacional. Como director editorial académico, coordinó 11 obras con ISBN-13 y procesos de salvaguardia de archivos históricos con FLACSO. Su trabajo ha contribuido a acuerdos normativos municipales y precedentes judiciales sobre pluralismo jurídico, propiedad colectiva y Derechos de la Naturaleza.</p>
+    </section>
+
+    <section class="section" id="consultoria">
+      <div class="section-head"><div><p class="section-kicker" data-i18n="02 · Áreas de especialidad">02 · Áreas de especialidad</p><h2 data-i18n="Consultoría y asesoría técnica">Consultoría y asesoría técnica</h2></div></div>
+      <div class="grid expertise-grid">
+        <article class="card expertise-card"><h3 data-i18n="Derechos colectivos y pluralismo jurídico">Derechos colectivos y pluralismo jurídico</h3><p data-i18n="Justicia indígena, peritajes antropológicos e interculturales para litigio estratégico, defensa territorial y consulta previa, libre e informada.">Justicia indígena, peritajes antropológicos e interculturales para litigio estratégico, defensa territorial y consulta previa, libre e informada.</p></article>
+        <article class="card expertise-card"><h3 data-i18n="Derechos de la naturaleza y gestión socioambiental">Derechos de la naturaleza y gestión socioambiental</h3><p data-i18n="Exigibilidad constitucional (Art. 71 CRE), restauración ecológica de suelos y cuencas hídricas, adaptación climática comunitaria y conflictos socioambientales.">Exigibilidad constitucional (Art. 71 CRE), restauración ecológica de suelos y cuencas hídricas, adaptación climática comunitaria y conflictos socioambientales.</p></article>
+        <article class="card expertise-card"><h3 data-i18n="Soberanía alimentaria (SOBAL) y DHANA">Soberanía alimentaria (SOBAL) y DHANA</h3><p data-i18n="Diagnósticos participativos, escuelas de formación comunitaria, mecanismos de exigibilidad del derecho a la alimentación y políticas públicas rurales.">Diagnósticos participativos, escuelas de formación comunitaria, mecanismos de exigibilidad del derecho a la alimentación y políticas públicas rurales.</p></article>
+        <article class="card expertise-card"><h3 data-i18n="Gobernanza y fortalecimiento organizativo">Gobernanza y fortalecimiento organizativo</h3><p data-i18n="Construcción participativa de mandatos, estatutos y reglamentos internos comunitarios; negociación técnica interinstitucional y resolución de conflictos.">Construcción participativa de mandatos, estatutos y reglamentos internos comunitarios; negociación técnica interinstitucional y resolución de conflictos.</p></article>
+        <article class="card expertise-card"><h3 data-i18n="Investigación aplicada y antropología visual">Investigación aplicada y antropología visual</h3><p data-i18n="Etnografía colaborativa, salvaguardia de archivos históricos comunitarios, revitalización de la memoria oral e investigación documental en fuentes primarias.">Etnografía colaborativa, salvaguardia de archivos históricos comunitarios, revitalización de la memoria oral e investigación documental en fuentes primarias.</p></article>
+        <article class="card expertise-card"><h3 data-i18n="Educomunicación y dirección editorial">Educomunicación y dirección editorial</h3><p data-i18n="Planes de comunicación territorial, producción radiofónica y audiovisual, gestión editorial académica, publicación científica e incidencia internacional.">Planes de comunicación territorial, producción radiofónica y audiovisual, gestión editorial académica, publicación científica e incidencia internacional.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="formacion">
+      <div class="section-head"><div><p class="section-kicker" data-i18n="03 · Formación">03 · Formación</p><h2 data-i18n="Estudios y trabajos de titulación">Estudios y trabajos de titulación</h2></div></div>
+      <div class="education-list">
+        <article class="card education-card"><h3 data-i18n="Magíster de Investigación en Antropología Visual">Magíster de Investigación en Antropología Visual</h3><p class="meta" data-i18n="FLACSO Sede Ecuador · Quito · 2024 · Registro SENESCYT: 1026-2024-2921547">FLACSO Sede Ecuador · Quito · 2024 · Registro SENESCYT: 1026-2024-2921547</p><p class="muted"><strong data-i18n="Tesis distinguida (2023):">Tesis distinguida (2023):</strong> <span data-i18n="“Territorio, cosmología y autogobierno Kitu Kara: Etnografía de la Comunidad La Toglla en Ecuador”.">“Territorio, cosmología y autogobierno Kitu Kara: Etnografía de la Comunidad La Toglla en Ecuador”.</span></p></article>
+        <article class="card education-card"><h3 data-i18n="Comunicador Social · Educomunicación en Arte y Cultura">Comunicador Social · Educomunicación en Arte y Cultura</h3><p class="meta" data-i18n="Universidad Central del Ecuador (UCE) · Quito · 2016 · Registro SENESCYT (2017): 1005-2017-1839701">Universidad Central del Ecuador (UCE) · Quito · 2016 · Registro SENESCYT (2017): 1005-2017-1839701</p><p class="muted"><strong data-i18n="Trabajo de grado:">Trabajo de grado:</strong> <span data-i18n="“Desaparecidos en Ecuador. Una aproximación al testimonio como herramienta discursiva de posicionamiento en los espacios y políticas públicas”.">“Desaparecidos en Ecuador. Una aproximación al testimonio como herramienta discursiva de posicionamiento en los espacios y políticas públicas”.</span></p></article>
+      </div>
+    </section>
+
+    <section class="section" id="hitos">
+      <div class="section-head"><div><p class="section-kicker" data-i18n="04 · Incidencia estratégica">04 · Incidencia estratégica</p><h2 data-i18n="Hitos normativos y jurisprudenciales">Hitos normativos y jurisprudenciales</h2></div></div>
+      <div class="milestone-list">
+        <article class="card milestone-card"><h3 data-i18n="Reforma al Reglamento de Servicios de EPMAPS · Resolución GG-2026-106 (octubre de 2026)">Reforma al Reglamento de Servicios de EPMAPS · Resolución GG-2026-106 (octubre de 2026)</h3><p data-i18n="Junto a autoridades de San Miguel del Común, Santa Anita y Oyacoto, condujo mesas de diálogo técnico con EPMAPS y dependencias del Municipio de Quito. La resolución (Oficio EPMAPS-GG-2026-0384-O, 8 de octubre de 2026) valida certificados comunitarios de posesión para trámites de agua potable y alcantarillado, incluso frente al registro catastral municipal, y establece 90 días para actualizar procesos internos.">Junto a autoridades de San Miguel del Común, Santa Anita y Oyacoto, condujo mesas de diálogo técnico con EPMAPS y dependencias del Municipio de Quito. La resolución (Oficio EPMAPS-GG-2026-0384-O, 8 de octubre de 2026) valida certificados comunitarios de posesión para trámites de agua potable y alcantarillado, incluso frente al registro catastral municipal, y establece 90 días para actualizar procesos internos.</p></article>
+        <article class="card milestone-card"><h3 data-i18n="Río Machángara reconocido como sujeto de derechos · seguimiento 2024–2026">Río Machángara reconocido como sujeto de derechos · seguimiento 2024–2026</h3><p data-i18n="Accionante principal como Presidente del Pueblo Kitu Kara en la Acción de Protección 17250-2024-00087, ante el Tribunal de Garantías Penales de Iñaquito. El proceso logró la declaratoria judicial del río como sujeto de Derechos de la Naturaleza (Art. 71 CRE) y ordenó su descontaminación, respeto integral y regeneración de ciclos vitales. Participa en mesas interinstitucionales de cumplimiento.">Accionante principal como Presidente del Pueblo Kitu Kara en la Acción de Protección 17250-2024-00087, ante el Tribunal de Garantías Penales de Iñaquito. El proceso logró la declaratoria judicial del río como sujeto de Derechos de la Naturaleza (Art. 71 CRE) y ordenó su descontaminación, respeto integral y regeneración de ciclos vitales. Participa en mesas interinstitucionales de cumplimiento.</p></article>
+        <article class="card milestone-card"><h3 data-i18n="Restitución de la Casa del Pueblo Kitu Kara · justicia indígena y registro urbano (2025–2026)">Restitución de la Casa del Pueblo Kitu Kara · justicia indígena y registro urbano (2025–2026)</h3><p data-i18n="Lideró el proceso jurisdiccional indígena cuya sentencia ECUARUNARI fue acatada por el Registro de la Propiedad del Distrito Metropolitano de Quito en mayo de 2025. Se restituyó la sede comunitaria histórica de La Floresta (aprox. 315 m²) y coordina su rehabilitación mediante minga comunitaria y alianzas de cooperación.">Lideró el proceso jurisdiccional indígena cuya sentencia ECUARUNARI fue acatada por el Registro de la Propiedad del Distrito Metropolitano de Quito en mayo de 2025. Se restituyó la sede comunitaria histórica de La Floresta (aprox. 315 m²) y coordina su rehabilitación mediante minga comunitaria y alianzas de cooperación.</p></article>
+        <article class="card milestone-card"><h3 data-i18n="Territorio ancestral La Toglla y caso Sinangoe · Corte Constitucional">Territorio ancestral La Toglla y caso Sinangoe · Corte Constitucional</h3><p data-i18n="Articulación comunitaria y presentación escrita y oral de amicus curiae en los casos 1779-18-EP/21 (Comunidad La Toglla: propiedad colectiva ancestral, autodeterminación y pluralismo jurídico) y 0273-19-JP (Comunidad A’i Cofán de Sinangoe, Sucumbíos: consentimiento previo, libre e informado frente a concesiones mineras, 2021).">Articulación comunitaria y presentación escrita y oral de amicus curiae en los casos 1779-18-EP/21 (Comunidad La Toglla: propiedad colectiva ancestral, autodeterminación y pluralismo jurídico) y 0273-19-JP (Comunidad A’i Cofán de Sinangoe, Sucumbíos: consentimiento previo, libre e informado frente a concesiones mineras, 2021).</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="experiencia">
+      <div class="section-head"><div><p class="section-kicker" data-i18n="05 · Trayectoria">05 · Trayectoria</p><h2 data-i18n="Experiencia, consultorías e investigación">Experiencia, consultorías e investigación</h2></div></div>
+      <div class="experience-list">
+        <article class="card experience-card"><h3 data-i18n="Presidente del Consejo de Gobierno">Presidente del Consejo de Gobierno</h3><p class="meta" data-i18n="Pueblo Kitu Kara · Nacionalidad Kichwa del Ecuador · ECUARUNARI–CONAIE · junio de 2021–actualidad">Pueblo Kitu Kara · Nacionalidad Kichwa del Ecuador · ECUARUNARI–CONAIE · junio de 2021–actualidad</p><ul><li data-i18n="Representación política, jurídica y territorial de más de 65 comunas, comunidades y organizaciones indígenas de Quito, Rumiñahui y Mejía.">Representación política, jurídica y territorial de más de 65 comunas, comunidades y organizaciones indígenas de Quito, Rumiñahui y Mejía.</li><li data-i18n="Articulación con organismos internacionales de derechos humanos, academia, gobiernos autónomos y cooperación para la defensa territorial, la gestión del agua, los servicios básicos y la justicia indígena.">Articulación con organismos internacionales de derechos humanos, academia, gobiernos autónomos y cooperación para la defensa territorial, la gestión del agua, los servicios básicos y la justicia indígena.</li><li data-i18n="Gestión de alianzas para rehabilitar la Casa del Pueblo Kitu Kara y acompañamiento a procesos de justicia indígena y reglamentos comunitarios en San José de Cocotog y Alangasí.">Gestión de alianzas para rehabilitar la Casa del Pueblo Kitu Kara y acompañamiento a procesos de justicia indígena y reglamentos comunitarios en San José de Cocotog y Alangasí.</li></ul></article>
+        <article class="card experience-card"><h3 data-i18n="Co-creador y coordinador técnico · Archivo Vivo: Memoria obrera e indígena del Ecuador en el siglo XX">Co-creador y coordinador técnico · Archivo Vivo: Memoria obrera e indígena del Ecuador en el siglo XX</h3><p class="meta" data-i18n="Archivo Histórico del Pueblo Kitu Kara – FLACSO Ecuador · julio de 2025–actualidad">Archivo Histórico del Pueblo Kitu Kara – FLACSO Ecuador · julio de 2025–actualidad</p><ul><li data-i18n="Proyecto de 18 meses financiado por FLACSO Ecuador (USD 40.000), para salvaguardar, digitalizar y difundir archivos históricos indígenas y obreros con acceso comunitario.">Proyecto de 18 meses financiado por FLACSO Ecuador (USD 40.000), para salvaguardar, digitalizar y difundir archivos históricos indígenas y obreros con acceso comunitario.</li><li data-i18n="Coordina investigación-acción participativa, devolución territorial y productos educomunicacionales para fortalecer la memoria colectiva.">Coordina investigación-acción participativa, devolución territorial y productos educomunicacionales para fortalecer la memoria colectiva.</li><li data-i18n="Articula la Brigada de Jóvenes de la Memoria Viva y procesos de formación continua con FLACSO Ecuador en memoria oral, comunicación intercultural y salvaguardia de archivos.">Articula la Brigada de Jóvenes de la Memoria Viva y procesos de formación continua con FLACSO Ecuador en memoria oral, comunicación intercultural y salvaguardia de archivos.</li></ul></article>
+        <article class="card experience-card"><h3 data-i18n="Director de Editorial y Publicaciones">Director de Editorial y Publicaciones</h3><p class="meta" data-i18n="Universidad Intercultural Amawtay Wasi · julio de 2024–enero de 2026">Universidad Intercultural Amawtay Wasi · julio de 2024–enero de 2026</p><ul><li data-i18n="Dirigió la política editorial universitaria en diálogo de saberes, interculturalidad, derechos colectivos y producción científica de pueblos y nacionalidades.">Dirigió la política editorial universitaria en diálogo de saberes, interculturalidad, derechos colectivos y producción científica de pueblos y nacionalidades.</li><li data-i18n="Coordinó edición, evaluación por pares, publicación y difusión de 11 obras científicas y culturales con registro ISBN-13.">Coordinó edición, evaluación por pares, publicación y difusión de 11 obras científicas y culturales con registro ISBN-13.</li><li data-i18n="Gestionó alianzas y coediciones con la Casa de la Cultura Ecuatoriana y la Fundación Frantz Fanon.">Gestionó alianzas y coediciones con la Casa de la Cultura Ecuatoriana y la Fundación Frantz Fanon.</li></ul></article>
+        <article class="card experience-card"><h3 data-i18n="Coordinador de equipo consultor · Mandato y reglamento interno Shiwiar">Coordinador de equipo consultor · Mandato y reglamento interno Shiwiar</h3><p class="meta" data-i18n="Nacionalidad Shiwiar del Ecuador (NASHIE) y Fundación EcoCiencia · 2025">Nacionalidad Shiwiar del Ecuador (NASHIE) y Fundación EcoCiencia · 2025</p><ul><li data-i18n="Diseñó la metodología, sistematizó nudos críticos y coordinó la redacción participativa del Mandato y reglamentación de los estatutos de NASHIE.">Diseñó la metodología, sistematizó nudos críticos y coordinó la redacción participativa del Mandato y reglamentación de los estatutos de NASHIE.</li><li data-i18n="Condujo entrevistas, grupos focales y talleres de validación en territorio amazónico, con aprobación final en Asamblea Comunitaria.">Condujo entrevistas, grupos focales y talleres de validación en territorio amazónico, con aprobación final en Asamblea Comunitaria.</li></ul></article>
+        <article class="card experience-card"><h3 data-i18n="Facilitador y docente experto · Escuela de Monitoras y Monitores Comunitarios">Facilitador y docente experto · Escuela de Monitoras y Monitores Comunitarios</h3><p class="meta" data-i18n="WWF Ecuador y CONFENIAE · febrero–marzo de 2024">WWF Ecuador y CONFENIAE · febrero–marzo de 2024</p><ul><li data-i18n="Diseñó e impartió un módulo de 30 horas sobre fortalecimiento de organizaciones indígenas y gobernanza para 20 participantes, con evaluación de aprendizajes.">Diseñó e impartió un módulo de 30 horas sobre fortalecimiento de organizaciones indígenas y gobernanza para 20 participantes, con evaluación de aprendizajes.</li></ul></article>
+        <article class="card experience-card"><h3 data-i18n="Coordinador de equipo consultor · Mandato Sapara">Coordinador de equipo consultor · Mandato Sapara</h3><p class="meta" data-i18n="Nacionalidad Sapara (NASE), Fundación EcoCiencia y Defensoría del Pueblo de Pastaza · agosto de 2023–mayo de 2024">Nacionalidad Sapara (NASE), Fundación EcoCiencia y Defensoría del Pueblo de Pastaza · agosto de 2023–mayo de 2024</p><ul><li data-i18n="Coordinó la formulación del instrumento normativo propio de gobernanza territorial de la Nacionalidad Sapara.">Coordinó la formulación del instrumento normativo propio de gobernanza territorial de la Nacionalidad Sapara.</li><li data-i18n="Facilitó deliberaciones, sistematizó normas consuetudinarias y articuló el trabajo con el Consejo de Gobierno, Asamblea Comunitaria y Defensoría del Pueblo.">Facilitó deliberaciones, sistematizó normas consuetudinarias y articuló el trabajo con el Consejo de Gobierno, Asamblea Comunitaria y Defensoría del Pueblo.</li></ul></article>
+        <article class="card experience-card"><h3 data-i18n="Docente experto y responsable académico · Curso de Litigio Estratégico e Interculturalidad">Docente experto y responsable académico · Curso de Litigio Estratégico e Interculturalidad</h3><p class="meta" data-i18n="Manos Unidas, MICC, CESA, UCE, Consejo de la Judicatura y GADIP Cayambe · noviembre de 2023">Manos Unidas, MICC, CESA, UCE, Consejo de la Judicatura y GADIP Cayambe · noviembre de 2023</p><ul><li data-i18n="Diseñó e impartió el curso “Pericias interculturales y antropológicas para el litigio estratégico en Derechos Humanos, Colectivos y de la Naturaleza” (12 horas académicas) para operadores de justicia, autoridades indígenas y defensores.">Diseñó e impartió el curso “Pericias interculturales y antropológicas para el litigio estratégico en Derechos Humanos, Colectivos y de la Naturaleza” (12 horas académicas) para operadores de justicia, autoridades indígenas y defensores.</li></ul></article>
+        <article class="card experience-card"><h3 data-i18n="Consultor · Manual de Justicia Indígena con Perspectiva de Género">Consultor · Manual de Justicia Indígena con Perspectiva de Género</h3><p class="meta" data-i18n="Movimiento Indígena y Campesino de Cotopaxi (MICC) · septiembre–diciembre de 2023 · publicación 2024">Movimiento Indígena y Campesino de Cotopaxi (MICC) · septiembre–diciembre de 2023 · publicación 2024</p><ul><li data-i18n="Coautoría, diseño editorial y estructuración normativa y metodológica de la segunda edición del manual, con enfoque de género e interculturalidad y apoyo de la Unión Europea.">Coautoría, diseño editorial y estructuración normativa y metodológica de la segunda edición del manual, con enfoque de género e interculturalidad y apoyo de la Unión Europea.</li></ul></article>
+        <article class="card experience-card"><h3 data-i18n="Consultor independiente y coordinador de comunicación territorial">Consultor independiente y coordinador de comunicación territorial</h3><p class="meta" data-i18n="Organización Waorani de Pastaza (OWAP), con Amazon Frontlines · abril de 2023–enero de 2024">Organización Waorani de Pastaza (OWAP), con Amazon Frontlines · abril de 2023–enero de 2024</p><ul><li data-i18n="Coordinó el equipo de comunicación propia de OWAP y asesoró al Consejo de Gobierno en defensa territorial frente a amenazas extractivas e incidencia internacional.">Coordinó el equipo de comunicación propia de OWAP y asesoró al Consejo de Gobierno en defensa territorial frente a amenazas extractivas e incidencia internacional.</li></ul></article>
+        <article class="card experience-card"><h3 data-i18n="Consultor técnico · Gestión comunitaria de páramos">Consultor técnico · Gestión comunitaria de páramos</h3><p class="meta" data-i18n="Agronomes et Vétérinaires Sans Frontières (AVSF Ecuador) · marzo–julio de 2022">Agronomes et Vétérinaires Sans Frontières (AVSF Ecuador) · marzo–julio de 2022</p><ul><li data-i18n="Realizó levantamiento técnico y análisis socio-territorial sobre gestión comunitaria de páramos en el territorio del Pueblo Kitu Kara.">Realizó levantamiento técnico y análisis socio-territorial sobre gestión comunitaria de páramos en el territorio del Pueblo Kitu Kara.</li></ul></article>
+        <article class="card experience-card"><h3 data-i18n="Coordinador e investigador principal · Memorias del Ilaló">Coordinador e investigador principal · Memorias del Ilaló</h3><p class="meta" data-i18n="Parroquia Rural de Guangopolo, Distrito Metropolitano de Quito · 2020–2021">Parroquia Rural de Guangopolo, Distrito Metropolitano de Quito · 2020–2021</p><ul><li data-i18n="Investigación antropológica desde adentro para revitalizar la memoria oral de guardianes ancestrales del cerro Tayta Ilaló, sus quebradas, vertientes y formas de cohabitación territorial, difundida mediante entrevistas documentales digitales.">Investigación antropológica desde adentro para revitalizar la memoria oral de guardianes ancestrales del cerro Tayta Ilaló, sus quebradas, vertientes y formas de cohabitación territorial, difundida mediante entrevistas documentales digitales.</li></ul></article>
+        <article class="card experience-card"><h3 data-i18n="Coproductor y locutor · Al Derecho y al Revés">Coproductor y locutor · Al Derecho y al Revés</h3><p class="meta" data-i18n="Colectivo Pro Derechos Humanos y Casa de la Cultura Ecuatoriana · 2019">Colectivo Pro Derechos Humanos y Casa de la Cultura Ecuatoriana · 2019</p><ul><li data-i18n="Producción mensual y conducción radiofónica especializada en el derecho humano a la alimentación y nutrición adecuada (DHANA) y políticas agroalimentarias.">Producción mensual y conducción radiofónica especializada en el derecho humano a la alimentación y nutrición adecuada (DHANA) y políticas agroalimentarias.</li></ul></article>
+        <article class="card experience-card"><h3 data-i18n="Coordinador general comunitario · Restauración ecológica y adaptación climática del Ilaló">Coordinador general comunitario · Restauración ecológica y adaptación climática del Ilaló</h3><p class="meta" data-i18n="Comunidad La Toglla · Secretaría de Ambiente (MDMQ) y Fondo Ambiental · marzo de 2017–marzo de 2019 · USD 63.000">Comunidad La Toglla · Secretaría de Ambiente (MDMQ) y Fondo Ambiental · marzo de 2017–marzo de 2019 · USD 63.000</p><ul><li data-i18n="Condujo la restauración de suelos, cosecha de agua, revegetación, reforestación y prevención de incendios en La Toglla, Alangasí Centro Poblado y San Francisco de Baños.">Condujo la restauración de suelos, cosecha de agua, revegetación, reforestación y prevención de incendios en La Toglla, Alangasí Centro Poblado y San Francisco de Baños.</li><li data-i18n="Implementó madera ramial fragmentada, reforestación nativa Nendo Dango, cosecha de agua y diques de piedra, en articulación con PUCE y ESPE; gestionó cronogramas, rendición comunitaria e informes técnicos y financieros.">Implementó madera ramial fragmentada, reforestación nativa Nendo Dango, cosecha de agua y diques de piedra, en articulación con PUCE y ESPE; gestionó cronogramas, rendición comunitaria e informes técnicos y financieros.</li></ul></article>
+        <article class="card experience-card"><h3 data-i18n="Responsable de Capacitación y Comunicación · Especialista en comunicación comunitaria">Responsable de Capacitación y Comunicación · Especialista en comunicación comunitaria</h3><p class="meta" data-i18n="FIAN Ecuador · Unión Europea, Misereor, Forum Syd y COSPE · marzo de 2017–octubre de 2019">FIAN Ecuador · Unión Europea, Misereor, Forum Syd y COSPE · marzo de 2017–octubre de 2019</p><ul><li data-i18n="Diseñó el Plan de Comunicación y ejecutó el proyecto binacional “Por el derecho a defender los derechos” sobre el derecho a la alimentación en Ecuador y Colombia.">Diseñó el Plan de Comunicación y ejecutó el proyecto binacional “Por el derecho a defender los derechos” sobre el derecho a la alimentación en Ecuador y Colombia.</li><li data-i18n="Facilitó talleres de comunicación comunitaria, DHANA, SOBAL y Derechos Colectivos con seis organizaciones en Guayas, Los Ríos, Esmeraldas, Azuay, Chimborazo y Pichincha.">Facilitó talleres de comunicación comunitaria, DHANA, SOBAL y Derechos Colectivos con seis organizaciones en Guayas, Los Ríos, Esmeraldas, Azuay, Chimborazo y Pichincha.</li><li data-i18n="Coordinó comunicación y logística de la Misión Internacional de Verificación “Territorios en Resistencia” en Kimsakocha y Río Blanco, junto a organizaciones de Ecuador, Colombia, Suecia y Canadá.">Coordinó comunicación y logística de la Misión Internacional de Verificación “Territorios en Resistencia” en Kimsakocha y Río Blanco, junto a organizaciones de Ecuador, Colombia, Suecia y Canadá.</li></ul></article>
+        <article class="card experience-card"><h3 data-i18n="Compilador e investigador testimonial">Compilador e investigador testimonial</h3><p class="meta" data-i18n="Revista Digital La Línea de Fuego · 2018">Revista Digital La Línea de Fuego · 2018</p><ul><li data-i18n="Investigación cualitativa y compilación ética de relatos en primera persona de familiares de personas desaparecidas en Ecuador.">Investigación cualitativa y compilación ética de relatos en primera persona de familiares de personas desaparecidas en Ecuador.</li></ul></article>
+        <article class="card experience-card"><h3 data-i18n="Investigador y coordinador metodológico · Diagnóstico situacional de Guangopolo">Investigador y coordinador metodológico · Diagnóstico situacional de Guangopolo</h3><p class="meta" data-i18n="GAD Parroquial Rural de Guangopolo (DMQ) · 2015">GAD Parroquial Rural de Guangopolo (DMQ) · 2015</p><ul><li data-i18n="Elaboró un diagnóstico integral parroquial a partir de fuentes del Archivo Nacional, entrevistas, grupos focales intergeneracionales y estadísticas públicas.">Elaboró un diagnóstico integral parroquial a partir de fuentes del Archivo Nacional, entrevistas, grupos focales intergeneracionales y estadísticas públicas.</li></ul></article>
+        <article class="card experience-card"><h3 data-i18n="Responsable de comunicación organizacional y producción radial">Responsable de comunicación organizacional y producción radial</h3><p class="meta">ASFADEC · 2013–2021</p><ul><li data-i18n="Produjo y condujo “Ayúdanos a Encontrarlos” (hoy “Tu voz en mi memoria”) en Rayuela Radio; elaboró boletines, realizó monitoreo de medios y produjo tres festivales artísticos por los derechos humanos.">Produjo y condujo “Ayúdanos a Encontrarlos” (hoy “Tu voz en mi memoria”) en Rayuela Radio; elaboró boletines, realizó monitoreo de medios y produjo tres festivales artísticos por los derechos humanos.</li></ul></article>
+        <article class="card experience-card"><h3 data-i18n="Autoridad comunitaria y Comisión de Justicia Indígena">Autoridad comunitaria y Comisión de Justicia Indígena</h3><p class="meta" data-i18n="Comunidad Ancestral La Toglla · diciembre de 2013–2022 · comunero activo">Comunidad Ancestral La Toglla · diciembre de 2013–2022 · comunero activo</p><ul><li data-i18n="Dirigente de Comunicación (2013–2015, 2020–2022), vicepresidente (2014–2015, 2018–2020), presidente del Consejo de Gobierno (2016–2018) e integrante de la Comisión de Justicia Indígena desde 2014. Convenios interinstitucionales, minga y defensa del territorio colectivo.">Dirigente de Comunicación (2013–2015, 2020–2022), vicepresidente (2014–2015, 2018–2020), presidente del Consejo de Gobierno (2016–2018) e integrante de la Comisión de Justicia Indígena desde 2014. Convenios interinstitucionales, minga y defensa del territorio colectivo.</li></ul></article>
+      </div>
+    </section>
+
+    <section class="section" id="publicaciones">
+      <div class="section-head"><div><p class="section-kicker" data-i18n="06 · Producción intelectual">06 · Producción intelectual</p><h2 data-i18n="Editorial, publicaciones y ponencias">Editorial, publicaciones y ponencias</h2></div></div>
+      <h3 style="margin-bottom:14px;color:var(--blue)" data-i18n="Catálogo editorial dirigido · 11 obras">Catálogo editorial dirigido · 11 obras</h3>
+      <div class="catalog">
+        <article class="book"><span class="book-number">01</span><h3>Despertando la magia de las palabras</h3><p data-i18n="M. P. Simbaña, M. A. Herrera, A. M. Simbaña y M. G. González · Editorial Amawtay Wasi">M. P. Simbaña, M. A. Herrera, A. M. Simbaña y M. G. González · Editorial Amawtay Wasi</p><p>ISBN 978-9942-7436-0-2</p></article>
+        <article class="book"><span class="book-number">02</span><h3 data-i18n="El legado histórico de Rumiñahui">El legado histórico de Rumiñahui</h3><p>H. F. Estrella Mejía y C. E. Pazmiño Vásquez · Editorial Amawtay Wasi</p><p>ISBN 978-9942-7436-1-9</p></article>
+        <article class="book"><span class="book-number">03</span><h3 data-i18n="Los museos no son neutrales: captura colonial, memoria y resistencia">Los museos no son neutrales: captura colonial, memoria y resistencia</h3><p>G. Anangonó, E. León, M. Mena et al. · Editorial Amawtay Wasi</p><p>ISBN 978-9942-7436-2-6</p></article>
+        <article class="book"><span class="book-number">04</span><h3 data-i18n="Epistemologías críticas y ciudadanía comunicacional">Epistemologías críticas y ciudadanía comunicacional</h3><p>E. León Castro y A. E. Maldonado (coords.) · Editorial Amawtay Wasi</p><p>ISBN 978-9942-7436-3-3</p></article>
+        <article class="book"><span class="book-number">05</span><h3>Aquiles Sinchitamyapash</h3><p>M. A. Zambrano Murillo (y D. Meythaler) · Casa de la Cultura Ecuatoriana / Amawtay Wasi</p><p>ISBN 978-9942-34-136-5</p></article>
+        <article class="book"><span class="book-number">06</span><h3>Yuma. Tratado de semiótica precolombina</h3><p>H. F. Montero Estrella · Casa de la Cultura Ecuatoriana / Amawtay Wasi</p><p>ISBN 978-9942-34-137-2</p></article>
+        <article class="book"><span class="book-number">07</span><h3 data-i18n="Bailar en los Andes. Rasgos de la danza en Ecuador">Bailar en los Andes. Rasgos de la danza en Ecuador</h3><p>C. F. Salvador Félix (Paco Salvador) · Editorial Amawtay Wasi</p><p>ISBN 978-9942-572-30-1</p></article>
+        <article class="book"><span class="book-number">08</span><h3 data-i18n="La herencia de Fanon en el siglo XXI: pensamiento crítico y transformación social">La herencia de Fanon en el siglo XXI: pensamiento crítico y transformación social</h3><p>N. Maldonado Torres, E. León Castro et al. · Amawtay Wasi / Fundación Frantz Fanon</p><p>ISBN 978-9942-624-49-9</p></article>
+        <article class="book"><span class="book-number">09</span><h3>Oralidades de los AMAWTAKUNA</h3><p>R. R. Chiliquinga Masaquiza · Editorial Amawtay Wasi</p><p>ISBN 978-9942-14-777-6</p></article>
+        <article class="book"><span class="book-number">10</span><h3 data-i18n="Epistemología de la comunicación comunitaria">Epistemología de la comunicación comunitaria</h3><p>E. León et al. · Editorial Amawtay Wasi</p><p>ISBN 978-9942-7130-9-4</p></article>
+        <article class="book"><span class="book-number">11</span><h3 data-i18n="Don Pedro de Zámbiza, un varajuk del siglo XVI">Don Pedro de Zámbiza, un varajuk del siglo XVI</h3><p>F. Salomón · Editorial Amawtay Wasi</p><p>ISBN 978-9942-34-139-6</p></article>
+      </div>
+
+      <h3 style="margin:34px 0 14px;color:var(--blue)" data-i18n="Publicaciones, libros y producción académica">Publicaciones, libros y producción académica</h3>
+      <div class="publication-list">
+        <article class="publication"><strong>Iza Pilaquinga, D. J. (2024).</strong> <span data-i18n="“Ecomedia Literacy’s El Buen Vivir/Sumak Kawsay: The Practice of Care in Media Education in Latin America”.">“Ecomedia Literacy’s El Buen Vivir/Sumak Kawsay: The Practice of Care in Media Education in Latin America”.</span> <em>Environmental Communication, 18(1–2), 82–87.</em> <a href="https://doi.org/10.1080/17524032.2023.2296838" target="_blank" rel="noopener noreferrer">doi.org/10.1080/17524032.2023.2296838</a> <span data-i18n="(coautoría con Sarawi Andrango, A. López y J. Share).">(coautoría con Sarawi Andrango, A. López y J. Share).</span></article>
+        <article class="publication"><strong>Andrango, S., &amp; Iza Pilaquinga, D. J. (2024).</strong> <em>Resistencia. Levantamiento indígena y popular de junio de 2022.</em> <span data-i18n="Poemario · Quito, Ecuador · ISBN">Poemario · Quito, Ecuador · ISBN</span> 978-9942-45-506-2.</article>
+        <article class="publication"><strong>Guamán Villa, N., González Toapanta, S., &amp; Iza Pilaquinga, D. J. (2024).</strong> <em data-i18n="Manual de justicia indígena con perspectiva de género.">Manual de justicia indígena con perspectiva de género.</em> MICC · <span data-i18n="coedición con apoyo de la Unión Europea.">coedición con apoyo de la Unión Europea.</span></article>
+        <article class="publication"><strong>Andrango, S., &amp; Iza Pilaquinga, D. (2022).</strong> <em>Somos.</em> Editorial Almandino · ISBN 978-612-49015-1-5.</article>
+        <article class="publication"><strong>Iza Pilaquinga, D. (Comp.). (2018, diciembre).</strong> <em>Daría mi vida solo para que la suelten: memorias de una madre.</em> <span data-i18n="Testimonio de Yanera Constante · Revista Digital La Línea de Fuego.">Testimonio de Yanera Constante · Revista Digital La Línea de Fuego.</span> <a href="https://lalineadefuego.info/daria-mi-vida-solo-para-que-la-suelten-memorias-de-una-madre-por-yanera-constante/" target="_blank" rel="noopener noreferrer">Leer artículo ↗</a></article>
+        <article class="publication"><strong>Iza Pilaquinga, D. (Comp.). (2018, septiembre).</strong> <em>Mi vida por encontrarte: memorias de una madre.</em> <span data-i18n="Testimonio de Elizabeth Rodríguez · Revista Digital La Línea de Fuego.">Testimonio de Elizabeth Rodríguez · Revista Digital La Línea de Fuego.</span> <a href="https://lalineadefuego.info/mi-vida-por-encontrarte-memorias-de-una-madre-por-elizabeth-rodriguez/" target="_blank" rel="noopener noreferrer">Leer artículo ↗</a></article>
+      </div>
+
+      <h3 style="margin:34px 0 14px;color:var(--blue)" data-i18n="Ponencias y participaciones internacionales">Ponencias y participaciones internacionales</h3>
+      <div class="publication-list">
+        <article class="publication"><strong>16 jun. 2026 · Berlín, Alemania.</strong> <span data-i18n="“La lucha indígena y popular contra la derecha en Ecuador: derechos colectivos, naturaleza y criminalización social”.">“La lucha indígena y popular contra la derecha en Ecuador: derechos colectivos, naturaleza y criminalización social”.</span> Lateinamerika-Institut, Freie Universität Berlin.</article>
+        <article class="publication"><strong>1 jun. 2026 · Montpellier, Francia.</strong> <span data-i18n="Conferencia magistral: “La Pachamama como titular de derechos – Pachamama as rights holder”.">Conferencia magistral: “La Pachamama como titular de derechos – Pachamama as rights holder”.</span> Society for Ethnobotany Annual Congress, Université de Montpellier.</article>
+        <article class="publication"><strong>30 may. 2026 · París, Francia.</strong> <span data-i18n="Con Sebastián Oviedo: “Recuperar territorio en la ciudad: Justicia indígena y lucha por la propiedad comunitaria en Quito”.">Con Sebastián Oviedo: “Recuperar territorio en la ciudad: Justicia indígena y lucha por la propiedad comunitaria en Quito”.</span> XLIV International Congress of LASA.</article>
+        <article class="publication"><strong>22 nov. 2024 · Tampa, Estados Unidos.</strong> <em>“Plurinationality from below. Contributions of collective subjects as an alternative to the advance of Neoliberalism. Engaging the political potential of Indigenous ontologies in neoliberal times”.</em> AAA Annual Meeting · <span data-i18n="con V. Lincán, M. Gupta y A. G. Dinamarca.">con V. Lincán, M. Gupta y A. G. Dinamarca.</span></article>
+        <article class="publication"><strong>19 abr. 2024 · Oxford, Reino Unido.</strong> <em>“Plurinationality from below. Collective subjects as an alternative to the advance of neoliberalism”.</em> Critical Indigenous Studies Network Conference, TORCH, University of Oxford.</article>
+        <article class="publication"><strong>2023 · Nueva York, Estados Unidos.</strong> <span data-i18n="Participación en la clausura del Foro Permanente de las Naciones Unidas para las Cuestiones Indígenas.">Participación en la clausura del Foro Permanente de las Naciones Unidas para las Cuestiones Indígenas.</span></article>
+        <article class="publication"><strong>2023 · Los Ángeles, Estados Unidos.</strong> <span data-i18n="Coloquio sobre Plurinacionalidad y Buen Vivir en UCLA.">Coloquio sobre Plurinacionalidad y Buen Vivir en UCLA.</span></article>
+        <article class="publication"><strong>2022–2023.</strong> <span data-i18n="Giras literarias y conversatorios en Alemania, España, México, Bolivia y Ecuador; participación en la Vicepresidencia del Estado Plurinacional de Bolivia, La Paz (2022).">Giras literarias y conversatorios en Alemania, España, México, Bolivia y Ecuador; participación en la Vicepresidencia del Estado Plurinacional de Bolivia, La Paz (2022).</span></article>
+      </div>
+    </section>
+
+    <section class="section" id="competencias">
+      <div class="section-head"><div><p class="section-kicker" data-i18n="07 · Herramientas y métodos">07 · Herramientas y métodos</p><h2 data-i18n="Competencias e idiomas">Competencias e idiomas</h2></div></div>
+      <div class="skills-grid">
+        <div class="skill-row"><strong data-i18n="Investigación y peritajes">Investigación y peritajes</strong><span data-i18n="Etnografía colaborativa, antropología visual, historia oral, sistematización de archivos comunitarios, fuentes primarias, estadísticas públicas, peritajes interculturales y diagnósticos participativos.">Etnografía colaborativa, antropología visual, historia oral, sistematización de archivos comunitarios, fuentes primarias, estadísticas públicas, peritajes interculturales y diagnósticos participativos.</span></div>
+        <div class="skill-row"><strong data-i18n="Gobernanza y facilitación">Gobernanza y facilitación</strong><span data-i18n="Mediación comunitaria, asambleas, grupos focales, mesas técnicas multiactor, mandatos y reglamentos, educación popular, cronogramas e informes técnicos y financieros.">Mediación comunitaria, asambleas, grupos focales, mesas técnicas multiactor, mandatos y reglamentos, educación popular, cronogramas e informes técnicos y financieros.</span></div>
+        <div class="skill-row"><strong data-i18n="Comunicación y edición">Comunicación y edición</strong><span data-i18n="Producción radiofónica y audiovisual, gestión editorial académica, comunicación estratégica para la defensa de derechos, monitoreo de medios y diseño gráfico institucional.">Producción radiofónica y audiovisual, gestión editorial académica, comunicación estratégica para la defensa de derechos, monitoreo de medios y diseño gráfico institucional.</span></div>
+        <div class="skill-row"><strong>Microsoft Office</strong><span data-i18n="Word intermedio-avanzado · PowerPoint intermedio · Excel básico-intermedio.">Word intermedio-avanzado · PowerPoint intermedio · Excel básico-intermedio.</span></div>
+        <div class="skill-row"><strong data-i18n="Herramientas digitales">Herramientas digitales</strong><span>Adobe Illustrator, Photoshop, InDesign, Premiere Pro y Audition · WordPress · Joomla · Moodle · Prezi · Canva · <span data-i18n="gestión de redes sociales institucionales">gestión de redes sociales institucionales</span>.</span></div>
+        <div class="skill-row"><strong data-i18n="Idiomas">Idiomas</strong><span data-i18n="Español nativo · Inglés B2 · Kichwa: comprensión y uso comunitario/territorial, en revitalización · Italiano básico.">Español nativo · Inglés B2 · Kichwa: comprensión y uso comunitario/territorial, en revitalización · Italiano básico.</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="referencias">
+      <div class="section-head"><div><p class="section-kicker" data-i18n="08 · Contactos">08 · Contactos</p><h2 data-i18n="Referencias profesionales">Referencias profesionales</h2></div></div>
+      <div class="grid references">
+        <article class="card reference"><h3>Raúl Llasag Fernández</h3><p data-i18n="PhD en Sociología · Docente de Doctorado (UCE) · Juez de la Corte Constitucional del Ecuador">PhD en Sociología · Docente de Doctorado (UCE) · Juez de la Corte Constitucional del Ecuador</p><p><a href="tel:+593996209113">+593 99 620 9113</a></p><p><a href="mailto:rllasag@hotmail.com">rllasag@hotmail.com</a></p></article>
+        <article class="card reference"><h3>Lina María Espinoza</h3><p data-i18n="Máster en Derechos Humanos · Coordinadora Jurídica del Programa de Defensores, Amazon Frontlines">Máster en Derechos Humanos · Coordinadora Jurídica del Programa de Defensores, Amazon Frontlines</p><p><a href="tel:+593986338495">+593 98 633 8495</a></p><p><a href="mailto:nuashirma@yahoo.es">nuashirma@yahoo.es</a></p></article>
+        <article class="card reference"><h3>Anita Tasiguano</h3><p data-i18n="Responsable de Observancia, Seguimiento y Evaluación · Consejo Nacional para la Igualdad de Pueblos y Nacionalidades">Responsable de Observancia, Seguimiento y Evaluación · Consejo Nacional para la Igualdad de Pueblos y Nacionalidades</p><p><a href="tel:+593997778788">+593 99 777 8788</a></p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span data-i18n="Derechos colectivos · Derechos de la naturaleza · Soberanía alimentaria · Antropología visual">Derechos colectivos · Derechos de la naturaleza · Soberanía alimentaria · Antropología visual</span>
+      <a href="https://daroizap.github.io/portafolio-dario-iza/" data-i18n="Volver al portafolio">Volver al portafolio</a>
+    </div>
+  </footer>
+  <script>
+    const translations = {
+      "Archivo & portafolio profesional": "Archive &amp; professional portfolio",
+      "Perfil": "Profile", "Hitos": "Milestones", "Experiencia": "Experience", "Publicaciones": "Publications", "Formación": "Education",
+      "Guardar PDF": "Save as PDF", "Currículum vitae · Consultoría e investigación": "Curriculum Vitae · Consulting & Research",
+      "Consultor en Derechos Colectivos, Derechos de la Naturaleza, Soberanía Alimentaria e Investigación Aplicada": "Consultant in Collective Rights, the Rights of Nature, Food Sovereignty & Applied Research",
+      "Comunicador comunitario · Máster de Investigación en Antropología Visual · Presidente del Consejo de Gobierno del Pueblo Kitu Kara": "Community communicator · MA in Visual Anthropology Research · President of the Kitu Kara People's Governing Council",
+      "Quito, Ecuador · Comunidad Ancestral La Toglla, Guangopolo": "Quito, Ecuador · La Toglla Ancestral Community, Guangopolo",
+      "Nacionalidad Kichwa · Pueblo Kitu Kara": "Kichwa nationality · Kitu Kara People",
+      "Ver trayectoria profesional": "Explore professional experience", "Volver al portafolio visual": "Back to visual portfolio",
+      "WWF Ecuador y CONFENIAE · febrero–marzo de 2024": "WWF Ecuador and CONFENIAE · February–March 2024",
+      "Agronomes et Vétérinaires Sans Frontières (AVSF Ecuador) · marzo–julio de 2022": "Agronomes et Vétérinaires Sans Frontières (AVSF Ecuador) · March–July 2022",
+      "Revista Digital La Línea de Fuego · 2018": "La Línea de Fuego Digital Magazine · 2018",
+      "01 · Perfil profesional": "01 · Professional profile", "Derechos, territorio y memoria": "Rights, territory & memory",
+      "Comunicador comunitario y Máster de Investigación en Antropología Visual por FLACSO Ecuador, con más de doce años de experiencia en investigación cualitativa, gestión de proyectos, articulación multiactor, litigio estratégico y exigibilidad de derechos junto a comunas, comunidades, pueblos y nacionalidades de la Sierra y la Amazonía ecuatoriana. Es Presidente del Consejo de Gobierno del Pueblo Kitu Kara y comunero de la Comunidad Ancestral La Toglla.": "Community communicator with an MA in Visual Anthropology Research from FLACSO Ecuador and more than 12 years of experience in qualitative research, project management, multi-stakeholder coordination, strategic litigation, and rights advocacy alongside communities, peoples, and Indigenous nationalities in the Ecuadorian highlands and Amazon. He is President of the Kitu Kara People's Governing Council and a member of the La Toglla Ancestral Community.",
+      "Ha coordinado equipos consultores multidisciplinarios; procesos participativos de mandatos y reglamentos propios con nacionalidades amazónicas Sapara, Shiwiar y Waorani; proyectos de restauración ecológica y adaptación climática comunitaria; y programas de Soberanía Alimentaria (SOBAL) y DHANA con apoyo de la Unión Europea y la cooperación internacional. Como director editorial académico, coordinó 11 obras con ISBN-13 y procesos de salvaguardia de archivos históricos con FLACSO. Su trabajo ha contribuido a acuerdos normativos municipales y precedentes judiciales sobre pluralismo jurídico, propiedad colectiva y Derechos de la Naturaleza.": "He has coordinated multidisciplinary consulting teams; participatory development of Indigenous mandates and regulations with the Sapara, Shiwiar, and Waorani nations; ecological restoration and community climate adaptation projects; and Food Sovereignty (SOBAL) and Adequate Food and Nutrition (DHANA) programs backed by the European Union and international cooperation. As an academic publishing director, he oversaw 11 ISBN-registered books and historical archive preservation with FLACSO. His work has contributed to municipal regulatory agreements and landmark cases on legal pluralism, collective land rights, and the Rights of Nature.",
+      "02 · Áreas de especialidad": "02 · Areas of expertise", "Consultoría y asesoría técnica": "Consulting & technical advisory",
+      "Derechos colectivos y pluralismo jurídico": "Collective rights & legal pluralism", "Justicia indígena, peritajes antropológicos e interculturales para litigio estratégico, defensa territorial y consulta previa, libre e informada.": "Indigenous justice; anthropological and intercultural expert assessments for strategic litigation; territorial defense; and free, prior, and informed consultation.",
+      "Derechos de la naturaleza y gestión socioambiental": "Rights of Nature & socio-environmental management", "Exigibilidad constitucional (Art. 71 CRE), restauración ecológica de suelos y cuencas hídricas, adaptación climática comunitaria y conflictos socioambientales.": "Constitutional rights advocacy (Art. 71 of Ecuador's Constitution); ecological restoration of soils and watersheds; community climate adaptation; and socio-environmental conflicts.",
+      "Soberanía alimentaria (SOBAL) y DHANA": "Food Sovereignty (SOBAL) & Adequate Food and Nutrition (DHANA)", "Diagnósticos participativos, escuelas de formación comunitaria, mecanismos de exigibilidad del derecho a la alimentación y políticas públicas rurales.": "Participatory assessments, community education programs, mechanisms to advance the right to food, and rural public policy.",
+      "Gobernanza y fortalecimiento organizativo": "Governance & organizational strengthening", "Construcción participativa de mandatos, estatutos y reglamentos internos comunitarios; negociación técnica interinstitucional y resolución de conflictos.": "Participatory development of community mandates, statutes, and internal rules; inter-institutional technical negotiation; and conflict resolution.",
+      "Investigación aplicada y antropología visual": "Applied research & visual anthropology", "Etnografía colaborativa, salvaguardia de archivos históricos comunitarios, revitalización de la memoria oral e investigación documental en fuentes primarias.": "Collaborative ethnography, preservation of community historical archives, revitalization of oral memory, and documentary research using primary sources.",
+      "Educomunicación y dirección editorial": "Educational communications & editorial leadership", "Planes de comunicación territorial, producción radiofónica y audiovisual, gestión editorial académica, publicación científica e incidencia internacional.": "Territorial communications strategies, radio and audiovisual production, academic publishing, scholarly publishing, and international advocacy.",
+      "03 · Formación": "03 · Education", "Estudios y trabajos de titulación": "Degrees & theses",
+      "Magíster de Investigación en Antropología Visual": "MA in Visual Anthropology Research", "FLACSO Sede Ecuador · Quito · 2024 · Registro SENESCYT: 1026-2024-2921547": "FLACSO Ecuador · Quito · 2024 · SENESCYT registration: 1026-2024-2921547",
+      "Tesis distinguida (2023):": "Distinguished master's thesis (2023):", "“Territorio, cosmología y autogobierno Kitu Kara: Etnografía de la Comunidad La Toglla en Ecuador”.": "“Territory, Cosmology and Kitu Kara Self-Governance: An Ethnography of the La Toglla Community in Ecuador.”",
+      "Comunicador Social · Educomunicación en Arte y Cultura": "Social Communication · Educational Communications in Arts & Culture",
+      "Universidad Central del Ecuador (UCE) · Quito · 2016 · Registro SENESCYT (2017): 1005-2017-1839701": "Central University of Ecuador (UCE) · Quito · 2016 · SENESCYT registration (2017): 1005-2017-1839701",
+      "Trabajo de grado:": "Undergraduate thesis:", "“Desaparecidos en Ecuador. Una aproximación al testimonio como herramienta discursiva de posicionamiento en los espacios y políticas públicas”.": "“Disappeared in Ecuador: Testimony as a Discursive Tool for Positioning in Public Spaces and Policy.”",
+      "04 · Incidencia estratégica": "04 · Strategic advocacy", "Hitos normativos y jurisprudenciales": "Legal & regulatory milestones",
+      "Reforma al Reglamento de Servicios de EPMAPS · Resolución GG-2026-106 (octubre de 2026)": "EPMAPS Service Regulation reform · Resolution GG-2026-106 (October 2026)",
+      "Junto a autoridades de San Miguel del Común, Santa Anita y Oyacoto, condujo mesas de diálogo técnico con EPMAPS y dependencias del Municipio de Quito. La resolución (Oficio EPMAPS-GG-2026-0384-O, 8 de octubre de 2026) valida certificados comunitarios de posesión para trámites de agua potable y alcantarillado, incluso frente al registro catastral municipal, y establece 90 días para actualizar procesos internos.": "Alongside authorities from San Miguel del Común, Santa Anita, and Oyacoto, he led technical dialogue with EPMAPS and Quito municipal departments. The resolution (EPMAPS-GG-2026-0384-O, October 8, 2026) recognizes community certificates of possession for water and sewer service applications, including when municipal cadastral records differ, and sets a 90-day deadline to update internal processes.",
+      "Río Machángara reconocido como sujeto de derechos · seguimiento 2024–2026": "Machángara River recognized as a rights-holder · follow-up 2024–2026",
+      "Accionante principal como Presidente del Pueblo Kitu Kara en la Acción de Protección 17250-2024-00087, ante el Tribunal de Garantías Penales de Iñaquito. El proceso logró la declaratoria judicial del río como sujeto de Derechos de la Naturaleza (Art. 71 CRE) y ordenó su descontaminación, respeto integral y regeneración de ciclos vitales. Participa en mesas interinstitucionales de cumplimiento.": "Lead claimant as President of the Kitu Kara People in Constitutional Protection Action 17250-2024-00087 before the Iñaquito Criminal Guarantees Court. The case secured judicial recognition of the river as a Rights of Nature holder (Art. 71 of Ecuador's Constitution), with orders for decontamination, comprehensive protection, and regeneration of its life cycles. He participates in inter-agency compliance meetings.",
+      "Restitución de la Casa del Pueblo Kitu Kara · justicia indígena y registro urbano (2025–2026)": "Restoration of the Kitu Kara People's House · Indigenous justice and urban land registry (2025–2026)",
+      "Lideró el proceso jurisdiccional indígena cuya sentencia ECUARUNARI fue acatada por el Registro de la Propiedad del Distrito Metropolitano de Quito en mayo de 2025. Se restituyó la sede comunitaria histórica de La Floresta (aprox. 315 m²) y coordina su rehabilitación mediante minga comunitaria y alianzas de cooperación.": "He led an Indigenous jurisdictional process whose ECUARUNARI ruling was implemented by Quito's Property Registry in May 2025. The historic community center in La Floresta (approximately 315 m²) was restored, and he coordinates its rehabilitation through community work parties and cooperation partnerships.",
+      "Territorio ancestral La Toglla y caso Sinangoe · Corte Constitucional": "La Toglla ancestral territory & Sinangoe case · Constitutional Court",
+      "Articulación comunitaria y presentación escrita y oral de amicus curiae en los casos 1779-18-EP/21 (Comunidad La Toglla: propiedad colectiva ancestral, autodeterminación y pluralismo jurídico) y 0273-19-JP (Comunidad A’i Cofán de Sinangoe, Sucumbíos: consentimiento previo, libre e informado frente a concesiones mineras, 2021).": "Community coordination and written and oral amicus curiae submissions in cases 1779-18-EP/21 (La Toglla Community: ancestral collective ownership, self-determination, and legal pluralism) and 0273-19-JP (A'i Cofán Community of Sinangoe, Sucumbíos: free, prior, and informed consent concerning mining concessions, 2021).",
+      "05 · Trayectoria": "05 · Career", "Experiencia, consultorías e investigación": "Professional experience, consulting & research",
+      "Presidente del Consejo de Gobierno": "President of the Governing Council", "Pueblo Kitu Kara · Nacionalidad Kichwa del Ecuador · ECUARUNARI–CONAIE · junio de 2021–actualidad": "Kitu Kara People · Kichwa nationality of Ecuador · ECUARUNARI–CONAIE · June 2021–present",
+      "Representación política, jurídica y territorial de más de 65 comunas, comunidades y organizaciones indígenas de Quito, Rumiñahui y Mejía.": "Political, legal, and territorial representation of more than 65 Indigenous communes, communities, and organizations across Quito, Rumiñahui, and Mejía.",
+      "Articulación con organismos internacionales de derechos humanos, academia, gobiernos autónomos y cooperación para la defensa territorial, la gestión del agua, los servicios básicos y la justicia indígena.": "Coordinates with international human rights bodies, academia, autonomous governments, and cooperation partners on territorial defense, water management, basic services, and Indigenous justice.",
+      "Gestión de alianzas para rehabilitar la Casa del Pueblo Kitu Kara y acompañamiento a procesos de justicia indígena y reglamentos comunitarios en San José de Cocotog y Alangasí.": "Builds partnerships to rehabilitate the Kitu Kara People's House and supports Indigenous justice processes and community regulations in San José de Cocotog and Alangasí.",
+      "Co-creador y coordinador técnico · Archivo Vivo: Memoria obrera e indígena del Ecuador en el siglo XX": "Co-creator & technical coordinator · Living Archive: Indigenous and Labor Memory in 20th-Century Ecuador",
+      "Archivo Histórico del Pueblo Kitu Kara – FLACSO Ecuador · julio de 2025–actualidad": "Kitu Kara People's Historical Archive – FLACSO Ecuador · July 2025–present",
+      "Proyecto de 18 meses financiado por FLACSO Ecuador (USD 40.000), para salvaguardar, digitalizar y difundir archivos históricos indígenas y obreros con acceso comunitario.": "An 18-month project funded by FLACSO Ecuador (USD 40,000) to preserve, digitize, and provide community access to Indigenous and labor history archives.",
+      "Coordina investigación-acción participativa, devolución territorial y productos educomunicacionales para fortalecer la memoria colectiva.": "Coordinates participatory action research, community knowledge-sharing, and educational communications products to strengthen collective memory.",
+      "Articula la Brigada de Jóvenes de la Memoria Viva y procesos de formación continua con FLACSO Ecuador en memoria oral, comunicación intercultural y salvaguardia de archivos.": "Coordinates the Living Memory Youth Brigade and continuing education with FLACSO Ecuador in oral memory, intercultural communication, and archive preservation.",
+      "Director de Editorial y Publicaciones": "Director of Editorial & Publications", "Universidad Intercultural Amawtay Wasi · julio de 2024–enero de 2026": "Amawtay Wasi Intercultural University · July 2024–January 2026",
+      "Dirigió la política editorial universitaria en diálogo de saberes, interculturalidad, derechos colectivos y producción científica de pueblos y nacionalidades.": "Led university publishing policy focused on knowledge dialogue, interculturality, collective rights, and scholarship by Indigenous peoples and nationalities.",
+      "Coordinó edición, evaluación por pares, publicación y difusión de 11 obras científicas y culturales con registro ISBN-13.": "Oversaw editing, peer review, publication, and distribution of 11 scholarly and cultural works with ISBN-13 registrations.",
+      "Gestionó alianzas y coediciones con la Casa de la Cultura Ecuatoriana y la Fundación Frantz Fanon.": "Developed partnerships and co-publications with the Ecuadorian House of Culture and the Frantz Fanon Foundation.",
+      "Coordinador de equipo consultor · Mandato y reglamento interno Shiwiar": "Consulting team coordinator · Shiwiar mandate & internal regulations",
+      "Nacionalidad Shiwiar del Ecuador (NASHIE) y Fundación EcoCiencia · 2025": "Shiwiar Nationality of Ecuador (NASHIE) and EcoCiencia Foundation · 2025",
+      "Diseñó la metodología, sistematizó nudos críticos y coordinó la redacción participativa del Mandato y reglamentación de los estatutos de NASHIE.": "Designed the methodology, synthesized key issues, and coordinated participatory drafting of NASHIE's mandate and bylaws.",
+      "Condujo entrevistas, grupos focales y talleres de validación en territorio amazónico, con aprobación final en Asamblea Comunitaria.": "Conducted interviews, focus groups, and validation workshops in the Amazon; the final draft was approved by the Community Assembly.",
+      "Facilitador y docente experto · Escuela de Monitoras y Monitores Comunitarios": "Facilitator & instructor · Community Monitor Training School",
+      "Diseñó e impartió un módulo de 30 horas sobre fortalecimiento de organizaciones indígenas y gobernanza para 20 participantes, con evaluación de aprendizajes.": "Designed and taught a 30-hour module on Indigenous organizational strengthening and governance for 20 participants, including learning assessments.",
+      "Coordinador de equipo consultor · Mandato Sapara": "Consulting team coordinator · Sapara mandate",
+      "Nacionalidad Sapara (NASE), Fundación EcoCiencia y Defensoría del Pueblo de Pastaza · agosto de 2023–mayo de 2024": "Sapara Nationality (NASE), EcoCiencia Foundation, and Pastaza Ombudsman's Office · August 2023–May 2024",
+      "Coordinó la formulación del instrumento normativo propio de gobernanza territorial de la Nacionalidad Sapara.": "Coordinated the development of the Sapara Nationality's own territorial governance instrument.",
+      "Facilitó deliberaciones, sistematizó normas consuetudinarias y articuló el trabajo con el Consejo de Gobierno, Asamblea Comunitaria y Defensoría del Pueblo.": "Facilitated deliberations, documented customary norms, and coordinated with the Governing Council, Community Assembly, and Ombudsman's Office.",
+      "Docente experto y responsable académico · Curso de Litigio Estratégico e Interculturalidad": "Instructor & academic lead · Strategic Litigation and Interculturality course",
+      "Manos Unidas, MICC, CESA, UCE, Consejo de la Judicatura y GADIP Cayambe · noviembre de 2023": "Manos Unidas, MICC, CESA, UCE, Judicial Council, and GADIP Cayambe · November 2023",
+      "Diseñó e impartió el curso “Pericias interculturales y antropológicas para el litigio estratégico en Derechos Humanos, Colectivos y de la Naturaleza” (12 horas académicas) para operadores de justicia, autoridades indígenas y defensores.": "Designed and taught a 12-hour course on “Intercultural and anthropological expert assessments for strategic litigation on human, collective, and nature rights” for justice professionals, Indigenous authorities, and advocates.",
+      "Consultor · Manual de Justicia Indígena con Perspectiva de Género": "Consultant · Indigenous Justice Handbook with a Gender Perspective",
+      "Movimiento Indígena y Campesino de Cotopaxi (MICC) · septiembre–diciembre de 2023 · publicación 2024": "Indigenous and Peasant Movement of Cotopaxi (MICC) · September–December 2023 · published 2024",
+      "Coautoría, diseño editorial y estructuración normativa y metodológica de la segunda edición del manual, con enfoque de género e interculturalidad y apoyo de la Unión Europea.": "Co-authored, designed, and developed the legal and methodological framework for the handbook's second edition, integrating gender and intercultural perspectives with European Union support.",
+      "Consultor independiente y coordinador de comunicación territorial": "Independent consultant & territorial communications coordinator",
+      "Organización Waorani de Pastaza (OWAP), con Amazon Frontlines · abril de 2023–enero de 2024": "Waorani Organization of Pastaza (OWAP), with Amazon Frontlines · April 2023–January 2024",
+      "Coordinó el equipo de comunicación propia de OWAP y asesoró al Consejo de Gobierno en defensa territorial frente a amenazas extractivas e incidencia internacional.": "Coordinated OWAP's Indigenous communications team and advised the Governing Council on territorial defense against extractive threats and international advocacy.",
+      "Consultor técnico · Gestión comunitaria de páramos": "Technical consultant · Community páramo management",
+      "Realizó levantamiento técnico y análisis socio-territorial sobre gestión comunitaria de páramos en el territorio del Pueblo Kitu Kara.": "Conducted technical fieldwork and socio-territorial analysis of community páramo management in Kitu Kara territory.",
+      "Coordinador e investigador principal · Memorias del Ilaló": "Coordinator & principal investigator · Memories of Ilaló",
+      "Parroquia Rural de Guangopolo, Distrito Metropolitano de Quito · 2020–2021": "Rural Parish of Guangopolo, Metropolitan District of Quito · 2020–2021",
+      "Investigación antropológica desde adentro para revitalizar la memoria oral de guardianes ancestrales del cerro Tayta Ilaló, sus quebradas, vertientes y formas de cohabitación territorial, difundida mediante entrevistas documentales digitales.": "Community-based anthropological research to revitalize oral memory among ancestral guardians of Tayta Ilaló, its ravines and springs, and local ways of inhabiting the territory; shared through digital documentary interviews.",
+      "Coproductor y locutor · Al Derecho y al Revés": "Co-producer & radio host · Al Derecho y al Revés",
+      "Colectivo Pro Derechos Humanos y Casa de la Cultura Ecuatoriana · 2019": "Human Rights Collective and Ecuadorian House of Culture · 2019",
+      "Producción mensual y conducción radiofónica especializada en el derecho humano a la alimentación y nutrición adecuada (DHANA) y políticas agroalimentarias.": "Produced and hosted a monthly radio program on the human right to adequate food and nutrition (DHANA) and food policy.",
+      "Coordinador general comunitario · Restauración ecológica y adaptación climática del Ilaló": "Community project lead · Ilaló ecological restoration & climate adaptation",
+      "Comunidad La Toglla · Secretaría de Ambiente (MDMQ) y Fondo Ambiental · marzo de 2017–marzo de 2019 · USD 63.000": "La Toglla Community · Environment Secretariat (Quito) and Environmental Fund · March 2017–March 2019 · USD 63,000",
+      "Condujo la restauración de suelos, cosecha de agua, revegetación, reforestación y prevención de incendios en La Toglla, Alangasí Centro Poblado y San Francisco de Baños.": "Led soil restoration, rainwater harvesting, revegetation, reforestation, and wildfire prevention in La Toglla, Alangasí Centro Poblado, and San Francisco de Baños.",
+      "Implementó madera ramial fragmentada, reforestación nativa Nendo Dango, cosecha de agua y diques de piedra, en articulación con PUCE y ESPE; gestionó cronogramas, rendición comunitaria e informes técnicos y financieros.": "Implemented ramial chipped wood, native Nendo Dango reforestation, rainwater harvesting, and stone check dams in partnership with PUCE and ESPE; managed schedules, community accountability, and technical and financial reporting.",
+      "Responsable de Capacitación y Comunicación · Especialista en comunicación comunitaria": "Training & communications lead · Community communications specialist",
+      "FIAN Ecuador · Unión Europea, Misereor, Forum Syd y COSPE · marzo de 2017–octubre de 2019": "FIAN Ecuador · European Union, Misereor, Forum Syd, and COSPE · March 2017–October 2019",
+      "Diseñó el Plan de Comunicación y ejecutó el proyecto binacional “Por el derecho a defender los derechos” sobre el derecho a la alimentación en Ecuador y Colombia.": "Designed the Communications Plan and implemented the binational “For the right to defend rights” project on the right to food in Ecuador and Colombia.",
+      "Facilitó talleres de comunicación comunitaria, DHANA, SOBAL y Derechos Colectivos con seis organizaciones en Guayas, Los Ríos, Esmeraldas, Azuay, Chimborazo y Pichincha.": "Facilitated workshops on community communications, DHANA, SOBAL, and collective rights with six organizations across Guayas, Los Ríos, Esmeraldas, Azuay, Chimborazo, and Pichincha.",
+      "Coordinó comunicación y logística de la Misión Internacional de Verificación “Territorios en Resistencia” en Kimsakocha y Río Blanco, junto a organizaciones de Ecuador, Colombia, Suecia y Canadá.": "Coordinated communications and logistics for the “Territories in Resistance” International Verification Mission in Kimsakocha and Río Blanco with organizations from Ecuador, Colombia, Sweden, and Canada.",
+      "Compilador e investigador testimonial": "Testimonial researcher & compiler",
+      "Investigación cualitativa y compilación ética de relatos en primera persona de familiares de personas desaparecidas en Ecuador.": "Conducted qualitative research and ethical compilation of first-person accounts by relatives of people who disappeared in Ecuador.",
+      "Investigador y coordinador metodológico · Diagnóstico situacional de Guangopolo": "Researcher & methodology coordinator · Guangopolo community assessment",
+      "GAD Parroquial Rural de Guangopolo (DMQ) · 2015": "Rural Parish Government of Guangopolo · 2015",
+      "Elaboró un diagnóstico integral parroquial a partir de fuentes del Archivo Nacional, entrevistas, grupos focales intergeneracionales y estadísticas públicas.": "Prepared a comprehensive parish assessment using National Archive sources, interviews, intergenerational focus groups, and public statistics.",
+      "Responsable de comunicación organizacional y producción radial": "Organizational communications & radio production lead",
+      "Produjo y condujo “Ayúdanos a Encontrarlos” (hoy “Tu voz en mi memoria”) en Rayuela Radio; elaboró boletines, realizó monitoreo de medios y produjo tres festivales artísticos por los derechos humanos.": "Produced and hosted “Help Us Find Them” (now “Your Voice in My Memory”) on Rayuela Radio; prepared press releases, monitored media, and produced three human rights arts festivals.",
+      "Autoridad comunitaria y Comisión de Justicia Indígena": "Community authority & Indigenous Justice Commission",
+      "Comunidad Ancestral La Toglla · diciembre de 2013–2022 · comunero activo": "La Toglla Ancestral Community · December 2013–2022 · active community member",
+      "Dirigente de Comunicación (2013–2015, 2020–2022), vicepresidente (2014–2015, 2018–2020), presidente del Consejo de Gobierno (2016–2018) e integrante de la Comisión de Justicia Indígena desde 2014. Convenios interinstitucionales, minga y defensa del territorio colectivo.": "Served as Communications Director (2013–2015, 2020–2022), Vice President (2014–2015, 2018–2020), Governing Council President (2016–2018), and member of the Indigenous Justice Commission from 2014. Developed institutional agreements, organized community work parties, and defended collective territory.",
+      "06 · Producción intelectual": "06 · Publications & scholarship", "Editorial, publicaciones y ponencias": "Publishing, publications & talks",
+      "Catálogo editorial dirigido · 11 obras": "Editorial catalog directed · 11 works",
+      "M. P. Simbaña, M. A. Herrera, A. M. Simbaña y M. G. González · Editorial Amawtay Wasi": "M. P. Simbaña, M. A. Herrera, A. M. Simbaña, and M. G. González · Amawtay Wasi Press",
+      "El legado histórico de Rumiñahui": "Rumiñahui's Historical Legacy",
+      "Los museos no son neutrales: captura colonial, memoria y resistencia": "Museums Are Not Neutral: Colonial Capture, Memory & Resistance",
+      "Epistemologías críticas y ciudadanía comunicacional": "Critical Epistemologies & Communicative Citizenship",
+      "Bailar en los Andes. Rasgos de la danza en Ecuador": "Dancing in the Andes: Features of Dance in Ecuador",
+      "La herencia de Fanon en el siglo XXI: pensamiento crítico y transformación social": "Fanon's Legacy in the 21st Century: Critical Thought & Social Transformation",
+      "Epistemología de la comunicación comunitaria": "Epistemology of Community Communication",
+      "Don Pedro de Zámbiza, un varajuk del siglo XVI": "Don Pedro de Zámbiza, a 16th-Century Varajuk",
+      "Publicaciones, libros y producción académica": "Publications, books & scholarship",
+      "“Ecomedia Literacy’s El Buen Vivir/Sumak Kawsay: The Practice of Care in Media Education in Latin America”.": "“Ecomedia Literacy’s El Buen Vivir/Sumak Kawsay: The Practice of Care in Media Education in Latin America.”",
+      "(coautoría con Sarawi Andrango, A. López y J. Share).": "(co-authored with Sarawi Andrango, A. López, and J. Share).",
+      "Poemario · Quito, Ecuador · ISBN": "Poetry book · Quito, Ecuador · ISBN",
+      "Manual de justicia indígena con perspectiva de género.": "Indigenous Justice Manual with a Gender Perspective.",
+      "coedición con apoyo de la Unión Europea.": "co-published with support from the European Union.",
+      "Testimonio de Yanera Constante · Revista Digital La Línea de Fuego.": "Testimony by Yanera Constante · La Línea de Fuego Digital Magazine.",
+      "Testimonio de Elizabeth Rodríguez · Revista Digital La Línea de Fuego.": "Testimony by Elizabeth Rodríguez · La Línea de Fuego Digital Magazine.",
+      "Leer artículo ↗": "Read article ↗",
+      "Ponencias y participaciones internacionales": "International talks & engagements",
+      "“La lucha indígena y popular contra la derecha en Ecuador: derechos colectivos, naturaleza y criminalización social”.": "“Indigenous and popular resistance to the right in Ecuador: collective rights, nature, and criminalization of social movements.”",
+      "Conferencia magistral: “La Pachamama como titular de derechos – Pachamama as rights holder”.": "Keynote lecture: “Pachamama as a rights-holder.”",
+      "Con Sebastián Oviedo: “Recuperar territorio en la ciudad: Justicia indígena y lucha por la propiedad comunitaria en Quito”.": "With Sebastián Oviedo: “Reclaiming territory in the city: Indigenous justice and the struggle for collective land rights in Quito.”",
+      "con V. Lincán, M. Gupta y A. G. Dinamarca.": "with V. Lincán, M. Gupta, and A. G. Dinamarca.",
+      "Participación en la clausura del Foro Permanente de las Naciones Unidas para las Cuestiones Indígenas.": "Participated in the closing of the United Nations Permanent Forum on Indigenous Issues.",
+      "Coloquio sobre Plurinacionalidad y Buen Vivir en UCLA.": "Colloquium on Plurinationality and Buen Vivir at UCLA.",
+      "Giras literarias y conversatorios en Alemania, España, México, Bolivia y Ecuador; participación en la Vicepresidencia del Estado Plurinacional de Bolivia, La Paz (2022).": "Literary tours and talks in Germany, Spain, Mexico, Bolivia, and Ecuador; engagement at the Vice Presidency of the Plurinational State of Bolivia, La Paz (2022).",
+      "07 · Herramientas y métodos": "07 · Methods & tools", "Competencias e idiomas": "Skills & languages",
+      "Investigación y peritajes": "Research & expert assessment",
+      "Etnografía colaborativa, antropología visual, historia oral, sistematización de archivos comunitarios, fuentes primarias, estadísticas públicas, peritajes interculturales y diagnósticos participativos.": "Collaborative ethnography, visual anthropology, oral history, community archive documentation, primary sources, public statistics, intercultural expert assessments, and participatory community assessments.",
+      "Gobernanza y facilitación": "Governance & facilitation",
+      "Mediación comunitaria, asambleas, grupos focales, mesas técnicas multiactor, mandatos y reglamentos, educación popular, cronogramas e informes técnicos y financieros.": "Community mediation, assemblies, focus groups, multi-stakeholder technical working groups, mandates and regulations, popular education, work plans, and technical and financial reporting.",
+      "Comunicación y edición": "Communications & publishing",
+      "Producción radiofónica y audiovisual, gestión editorial académica, comunicación estratégica para la defensa de derechos, monitoreo de medios y diseño gráfico institucional.": "Radio and audiovisual production, academic publishing, strategic communications for rights advocacy, media monitoring, and institutional graphic design.",
+      "Word intermedio-avanzado · PowerPoint intermedio · Excel básico-intermedio.": "Word: intermediate–advanced · PowerPoint: intermediate · Excel: basic–intermediate.",
+      "Herramientas digitales": "Digital tools", "gestión de redes sociales institucionales": "institutional social media management",
+      "Idiomas": "Languages", "Español nativo · Inglés B2 · Kichwa: comprensión y uso comunitario/territorial, en revitalización · Italiano básico.": "Spanish: native · English: B2 · Kichwa: community and territorial comprehension/use, in revitalization · Italian: basic.",
+      "08 · Contactos": "08 · Contacts", "Referencias profesionales": "Professional references",
+      "PhD en Sociología · Docente de Doctorado (UCE) · Juez de la Corte Constitucional del Ecuador": "PhD in Sociology · Doctoral faculty (UCE) · Judge of the Constitutional Court of Ecuador",
+      "Máster en Derechos Humanos · Coordinadora Jurídica del Programa de Defensores, Amazon Frontlines": "MA in Human Rights · Legal Coordinator, Defenders Program, Amazon Frontlines",
+      "Responsable de Observancia, Seguimiento y Evaluación · Consejo Nacional para la Igualdad de Pueblos y Nacionalidades": "Monitoring, Follow-up & Evaluation Lead · National Council for the Equality of Peoples and Nationalities",
+      "Derechos colectivos · Derechos de la naturaleza · Soberanía alimentaria · Antropología visual": "Collective rights · Rights of Nature · Food sovereignty · Visual anthropology",
+      "Volver al portafolio": "Back to portfolio"
+    };
+    const reverse = Object.fromEntries(Object.entries(translations).map(([es, en]) => [en, es]));
+    const toggle = document.getElementById("language-toggle");
+    let language = "es";
+    try {
+      if (localStorage.getItem("darioPortfolioLanguage") === "en") language = "en";
+    } catch (error) {
+      // The page remains usable when browser storage is unavailable.
+    }
+
+    function setLanguage(next) {
+      language = next === "en" ? "en" : "es";
+      document.documentElement.lang = language;
+      document.title = language === "en"
+        ? "Darío Javier Iza Pilaquinga — Professional CV"
+        : "Darío Javier Iza Pilaquinga — CV profesional";
+      document.querySelector('meta[name="description"]').content = language === "en"
+        ? "Professional CV of Darío Javier Iza Pilaquinga: consulting, collective rights, Rights of Nature, applied research, and visual anthropology."
+        : "Currículum profesional de Darío Javier Iza Pilaquinga: consultoría, derechos colectivos, derechos de la naturaleza, investigación aplicada y antropología visual.";
+      document.querySelectorAll("[data-i18n]").forEach((element) => {
+        const key = element.dataset.i18n;
+        const translated = language === "en" ? translations[key] : reverse[key];
+        if (translated) element.innerHTML = translated;
+      });
+      toggle.textContent = language === "en" ? "Español" : "English";
+      toggle.setAttribute("aria-label", language === "en" ? "Cambiar a español" : "Switch to English");
+      try {
+        localStorage.setItem("darioPortfolioLanguage", language);
+      } catch (error) {
+        // The selected language still applies for this visit.
+      }
+    }
+
+    toggle.addEventListener("click", () => setLanguage(language === "es" ? "en" : "es"));
+    document.getElementById("print-button").addEventListener("click", () => window.print());
+    if (language === "en") setLanguage("en");
+  </script>
+</body>
+</html>
