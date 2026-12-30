@@ -65,8 +65,6 @@
       position: relative; overflow: hidden; padding: clamp(28px, 5vw, 54px); border-radius: 24px; color: var(--paper);
       background: var(--blue); box-shadow: 0 22px 56px rgba(22,21,19,.12);
     }
-    .hero-layout { display: grid; grid-template-columns: minmax(0,1.4fr) minmax(270px,.75fr); gap: 30px; align-items: center; }
-    .hero-copy { min-width: 0; }
     .eyebrow { margin: 0 0 8px; color: var(--gold); font: 10px/1.5 var(--mono); letter-spacing: .16em; text-transform: uppercase; }
     h1 { margin: 0; font: 600 clamp(38px, 6vw, 68px)/.98 var(--serif); letter-spacing: -.035em; }
     .hero-title { max-width: 850px; margin: 16px 0 8px; color: #f3d58d; font-size: clamp(20px, 2.8vw, 28px); line-height: 1.25; }
@@ -78,9 +76,6 @@
     .hero .button { color: var(--paper); border-color: rgba(245,241,232,.3); background: transparent; }
     .hero .button.primary { color: var(--ink); background: #f3d58d; border-color: #f3d58d; }
     .hero .button:hover { border-color: var(--paper); }
-    .hero-portrait { position: relative; min-width: 0; margin: 0; padding: 9px; border: 1px solid rgba(245,241,232,.3); border-radius: 18px; background: rgba(245,241,232,.08); }
-    .hero-portrait img { display: block; width: 100%; aspect-ratio: 4 / 3; border-radius: 11px; object-fit: cover; }
-    .hero-portrait figcaption { padding: 10px 5px 2px; color: rgba(245,241,232,.88); font: 9px/1.5 var(--mono); letter-spacing: .08em; text-transform: uppercase; }
     .chakana-mark { width: 44px; height: 44px; color: var(--gold); flex: 0 0 auto; }
     .chakana-mark path { fill: currentColor; }
     .chakana-mark rect { fill: var(--paper); }
@@ -94,11 +89,24 @@
     .lead { max-width: 940px; color: var(--muted); font-size: 16px; }
     .visual-head { align-items: center; }
     .photo-intro { max-width: 800px; margin: -7px 0 15px; color: var(--muted); font-size: 13px; }
-    .photo-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 12px; }
-    .photo-card { min-width: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
-    .photo-card img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
-    .photo-card figcaption { min-height: 62px; padding: 11px 13px 13px; color: var(--muted); font: 9px/1.5 var(--mono); letter-spacing: .04em; }
-    .photo-caption-title { display: block; margin-bottom: 3px; color: var(--blue); font: 600 15px/1.15 var(--serif); letter-spacing: 0; }
+    .photo-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 22px; }
+    .photo-card { min-width: 0; overflow: hidden; display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 16px; background: var(--card); box-shadow: 0 2px 5px rgba(22,21,19,.06); transition: box-shadow .35s ease, transform .35s ease; }
+    .photo-card:hover { box-shadow: 0 16px 35px rgba(22,21,19,.16); transform: translateY(-2px); }
+    .photo-frame { position: relative; display: block; overflow: hidden; aspect-ratio: 4 / 3; background: var(--paper-dark); color: var(--ink); }
+    .photo-frame img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; filter: contrast(1.03) saturate(.95); transition: transform .7s cubic-bezier(.22,1,.36,1), filter .45s ease; }
+    .photo-frame--contain img { object-fit: contain; }
+    .photo-card:hover .photo-frame img { transform: scale(1.035); filter: contrast(1.06) saturate(1.02); }
+    .photo-frame::before { position: absolute; z-index: 2; inset: 15px; content: ""; pointer-events: none; background: linear-gradient(var(--paper) 0 0) left top/22px 1.5px, linear-gradient(var(--paper) 0 0) left top/1.5px 22px, linear-gradient(var(--paper) 0 0) right top/22px 1.5px, linear-gradient(var(--paper) 0 0) right top/1.5px 22px, linear-gradient(var(--red) 0 0) left bottom/22px 1.5px, linear-gradient(var(--red) 0 0) left bottom/1.5px 22px, linear-gradient(var(--gold) 0 0) right bottom/22px 1.5px, linear-gradient(var(--gold) 0 0) right bottom/1.5px 22px; background-repeat: no-repeat; }
+    .photo-frame::after { position: absolute; z-index: 3; top: 11px; right: 16px; content: "✧"; color: var(--paper); font: 25px/1 var(--serif); text-shadow: 0 1px 5px rgba(22,21,19,.7); }
+    .photo-category { position: absolute; z-index: 4; top: 12px; left: 12px; max-width: calc(100% - 55px); padding: 5px 11px; overflow: hidden; border: 1px solid var(--line); border-radius: 999px; background: rgba(250,247,242,.95); color: var(--ink); font: 9px/1.3 var(--mono); letter-spacing: .1em; text-overflow: ellipsis; text-transform: uppercase; white-space: nowrap; }
+    .photo-body { display: flex; flex: 1; flex-direction: column; justify-content: space-between; gap: 17px; padding: 21px; }
+    .photo-copy { display: grid; align-content: start; gap: 8px; }
+    .photo-meta { margin: 0; color: var(--gold); font: 9px/1.5 var(--mono); letter-spacing: .12em; text-transform: uppercase; }
+    .photo-title { color: var(--ink); font: 500 25px/1.15 var(--serif); }
+    .photo-desc { display: -webkit-box; overflow: hidden; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.6; -webkit-box-orient: vertical; -webkit-line-clamp: 3; }
+    .photo-footer { display: flex; justify-content: flex-end; padding-top: 11px; border-top: 1px solid var(--line); }
+    .photo-link { color: var(--red); font: 9px/1.4 var(--mono); letter-spacing: .12em; text-decoration: none; text-transform: uppercase; }
+    .photo-link:hover { color: var(--ink); }
     .grid { display: grid; gap: 14px; }
     .expertise-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
     .card { padding: 20px; border: 1px solid var(--line); border-radius: 15px; background: var(--card); }
@@ -139,7 +147,6 @@
       .brand { margin-right: auto; }
       .nav { order: 3; width: 100%; justify-content: flex-start; overflow-x: auto; padding: 4px 0 2px; }
       main { padding: 26px 18px 56px; }
-      .hero-layout { grid-template-columns: minmax(0,1.2fr) minmax(230px,.8fr); gap: 20px; }
       .photo-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
     }
     @media (max-width: 620px) {
@@ -153,8 +160,6 @@
       .nav { gap: 16px; }
       main { padding: 20px 13px 42px; }
       .hero { padding: 27px 21px; border-radius: 18px; }
-      .hero-layout { grid-template-columns: 1fr; }
-      .hero-portrait { max-width: 560px; }
       .hero-contact { display: grid; gap: 6px; }
       .section { margin-top: 42px; }
       .section-head { align-items: start; }
@@ -207,8 +212,6 @@
 
   <main id="inicio">
     <section class="hero" aria-labelledby="page-title">
-      <div class="hero-layout">
-        <div class="hero-copy">
       <p class="eyebrow" data-i18n="Currículum vitae · Consultoría e investigación">Currículum vitae · Consultoría e investigación</p>
       <h1 id="page-title">Darío Javier<br>Iza Pilaquinga</h1>
       <p class="hero-title" data-i18n="Consultor en Derechos Colectivos, Derechos de la Naturaleza, Soberanía Alimentaria e Investigación Aplicada">Consultor en Derechos Colectivos, Derechos de la Naturaleza, Soberanía Alimentaria e Investigación Aplicada</p>
@@ -224,16 +227,6 @@
       <div class="hero-actions no-print">
         <a class="button primary" href="#experiencia" data-i18n="Ver trayectoria profesional">Ver trayectoria profesional</a>
         <a class="button" href="https://daroizap.github.io/portafolio-dario-iza/" data-i18n="Volver al portafolio visual">Volver al portafolio visual</a>
-      </div>
-        </div>
-        <figure class="hero-portrait">
-          <img src="../assets/kitu-kara-autoridades-2024.jpg" alt="Autoridades del Pueblo Kitu Kara reunidas bajo su estandarte" data-i18n-alt="Autoridades del Pueblo Kitu Kara reunidas bajo su estandarte" width="1600" height="1200" fetchpriority="high" decoding="async">
-          <svg class="chakana-mark" viewBox="0 0 100 100" aria-hidden="true" style="position:absolute;top:17px;right:17px;filter:drop-shadow(0 2px 6px #161513)">
-            <path d="M41 8h18v17h16v17h17v18H75v16H59v16H41V76H25V60H8V42h17V25h16z"/>
-            <rect x="42" y="42" width="16" height="16" rx="2"/>
-          </svg>
-          <figcaption data-i18n="Autoridades del Pueblo Kitu Kara · 2024">Autoridades del Pueblo Kitu Kara · 2024</figcaption>
-        </figure>
       </div>
     </section>
 
@@ -253,10 +246,72 @@
       </div>
       <p class="photo-intro" data-i18n="El motivo geométrico escalonado se inspira en la chakana que aparece en estas imágenes. Acompaña este registro del territorio y de las comunidades que dan sentido a este trabajo.">El motivo geométrico escalonado se inspira en la chakana que aparece en estas imágenes. Acompaña este registro del territorio y de las comunidades que dan sentido a este trabajo.</p>
       <div class="photo-grid">
-        <figure class="photo-card"><img src="../assets/chakana-floral-2026.jpg" alt="Chakana elaborada con flores en una ceremonia comunitaria" data-i18n-alt="Chakana elaborada con flores en una ceremonia comunitaria" width="1600" height="900" loading="lazy" decoding="async"><figcaption><span class="photo-caption-title" data-i18n="La chakana floral">La chakana floral</span><span data-i18n="Símbolo trazado con flores · 2026">Símbolo trazado con flores · 2026</span></figcaption></figure>
-        <figure class="photo-card"><img src="../assets/pampamesa-2026.jpg" alt="Pampamesa comunitaria y encuentro colectivo" data-i18n-alt="Pampamesa comunitaria y encuentro colectivo" width="1600" height="1200" loading="lazy" decoding="async"><figcaption><span class="photo-caption-title" data-i18n="Encuentro y alimento compartido">Encuentro y alimento compartido</span><span data-i18n="Pampamesa comunitaria · 2026">Pampamesa comunitaria · 2026</span></figcaption></figure>
-        <figure class="photo-card"><img src="../assets/kitu-vertiente-2024.jpg" alt="Darío Iza Pilaquinga y una autoridad comunitaria junto a una vertiente" data-i18n-alt="Darío Iza Pilaquinga y una autoridad comunitaria junto a una vertiente" width="1600" height="1200" loading="lazy" decoding="async"><figcaption><span class="photo-caption-title" data-i18n="Territorio y agua">Territorio y agua</span><span data-i18n="Vertiente de la Comunidad Ancestral La Toglla · 2024">Vertiente de la Comunidad Ancestral La Toglla · 2024</span></figcaption></figure>
-        <figure class="photo-card"><img src="../assets/onu-delegacion-2025.jpg" alt="Darío Iza Pilaquinga junto a delegados indígenas en las Naciones Unidas" data-i18n-alt="Darío Iza Pilaquinga junto a delegados indígenas en las Naciones Unidas" width="1600" height="1200" loading="lazy" decoding="async"><figcaption><span class="photo-caption-title" data-i18n="Voces indígenas en espacios internacionales">Voces indígenas en espacios internacionales</span><span data-i18n="Delegación indígena ante Naciones Unidas · 2025">Delegación indígena ante Naciones Unidas · 2025</span></figcaption></figure>
+        <article class="photo-card">
+          <a class="photo-frame" href="../assets/oxford-2024.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/oxford-2024.jpg" alt="Darío Iza Pilaquinga en la Universidad de Oxford, abril de 2024" data-i18n-alt="Darío Iza Pilaquinga en la Universidad de Oxford, abril de 2024" width="1200" height="1600" style="object-position:50% 62%" loading="lazy" decoding="async">
+            <span class="photo-category" data-i18n="Diplomacia y Academia">Diplomacia y Academia</span>
+          </a>
+          <div class="photo-body"><div class="photo-copy">
+            <p class="photo-meta" data-i18n="Oxford, Reino Unido · Abril de 2024">Oxford, Reino Unido · Abril de 2024</p>
+            <h3 class="photo-title" data-i18n="Oxford: Academia e identidad desde el sur">Oxford: Academia e identidad desde el sur</h3>
+            <p class="photo-desc" data-i18n="Participación en el marco de la Critical Indigenous Studies Network Conference en The Oxford Research Centre in the Humanities (TORCH), St. Anne’s College, University of Oxford. Un diálogo entre el pensamiento crítico universitario y las epistemologías andinas.">Participación en el marco de la Critical Indigenous Studies Network Conference en The Oxford Research Centre in the Humanities (TORCH), St. Anne’s College, University of Oxford. Un diálogo entre el pensamiento crítico universitario y las epistemologías andinas.</p>
+          </div><div class="photo-footer"><a class="photo-link" href="../assets/oxford-2024.jpg" target="_blank" rel="noopener noreferrer" data-i18n="Ver foto original →">Ver foto original →</a></div></div>
+        </article>
+        <article class="photo-card">
+          <a class="photo-frame" href="../assets/kitu-kara-autoridades-2024.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/kitu-kara-autoridades-2024.jpg" alt="Autoridades Kitu Kara reunidas bajo su estandarte" data-i18n-alt="Autoridades Kitu Kara reunidas bajo su estandarte" width="1600" height="1200" style="object-position:50% 22%" loading="lazy" decoding="async">
+            <span class="photo-category" data-i18n="Territorio">Territorio</span>
+          </a>
+          <div class="photo-body"><div class="photo-copy">
+            <p class="photo-meta" data-i18n="Pueblo Kitu Kara · Nacionalidad Kichwa">Pueblo Kitu Kara · Nacionalidad Kichwa</p>
+            <h3 class="photo-title" data-i18n="Vara de Mando y autoridad comunitaria">Vara de Mando y autoridad comunitaria</h3>
+            <p class="photo-desc" data-i18n="Autoridades del Pueblo Kitu Kara reunidas bajo el símbolo solar de ocho puntas. El ejercicio de la palabra, la Vara de Mando y el gobierno propio como pilares del pluralismo jurídico y la defensa territorial.">Autoridades del Pueblo Kitu Kara reunidas bajo el símbolo solar de ocho puntas. El ejercicio de la palabra, la Vara de Mando y el gobierno propio como pilares del pluralismo jurídico y la defensa territorial.</p>
+          </div><div class="photo-footer"><a class="photo-link" href="../assets/kitu-kara-autoridades-2024.jpg" target="_blank" rel="noopener noreferrer" data-i18n="Ver foto original →">Ver foto original →</a></div></div>
+        </article>
+        <article class="photo-card">
+          <a class="photo-frame" href="../assets/kitu-vertiente-2024.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/kitu-vertiente-2024.jpg" alt="Darío Iza Pilaquinga junto a una autoridad comunitaria en una vertiente de La Toglla" data-i18n-alt="Darío Iza Pilaquinga junto a una autoridad comunitaria en una vertiente de La Toglla" width="1600" height="1200" style="object-position:50% 25%" loading="lazy" decoding="async">
+            <span class="photo-category" data-i18n="Ritual y Archivo">Ritual y Archivo</span>
+          </a>
+          <div class="photo-body"><div class="photo-copy">
+            <p class="photo-meta" data-i18n="Territorio Kitu · Octubre de 2024">Territorio Kitu · Octubre de 2024</p>
+            <h3 class="photo-title" data-i18n="Vertiente sagrada y llamado del churo">Vertiente sagrada y llamado del churo</h3>
+            <p class="photo-desc" data-i18n="Recorrido territorial junto a una vertiente natural acompañada por el sonido ritual del churo (pututu). Registro de la relación inseparable entre agua, espiritualidad y memoria ancestral.">Recorrido territorial junto a una vertiente natural acompañada por el sonido ritual del churo (pututu). Registro de la relación inseparable entre agua, espiritualidad y memoria ancestral.</p>
+          </div><div class="photo-footer"><a class="photo-link" href="../assets/kitu-vertiente-2024.jpg" target="_blank" rel="noopener noreferrer" data-i18n="Ver foto original →">Ver foto original →</a></div></div>
+        </article>
+        <article class="photo-card">
+          <a class="photo-frame photo-frame--contain" href="../assets/chakana-floral-2026.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/chakana-floral-2026.jpg" alt="Chakana floral de ocho puntas trazada con pétalos sobre el pasto" data-i18n-alt="Chakana floral de ocho puntas trazada con pétalos sobre el pasto" width="1600" height="900" style="object-position:50% 42%" loading="lazy" decoding="async">
+            <span class="photo-category" data-i18n="Ritual y Archivo">Ritual y Archivo</span>
+          </a>
+          <div class="photo-body"><div class="photo-copy">
+            <p class="photo-meta" data-i18n="Encuentro andino · Agosto de 2026">Encuentro andino · Agosto de 2026</p>
+            <h3 class="photo-title" data-i18n="Chakana floral al aire libre">Chakana floral al aire libre</h3>
+            <p class="photo-desc" data-i18n="Una chakana de flores trazada sobre el pasto durante un encuentro andino. La imagen destaca el trabajo colectivo y el motivo geométrico.">Una chakana de flores trazada sobre el pasto durante un encuentro andino. La imagen destaca el trabajo colectivo y el motivo geométrico.</p>
+          </div><div class="photo-footer"><a class="photo-link" href="../assets/chakana-floral-2026.jpg" target="_blank" rel="noopener noreferrer" data-i18n="Ver foto original →">Ver foto original →</a></div></div>
+        </article>
+        <article class="photo-card">
+          <a class="photo-frame" href="../assets/pampamesa-2026.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/pampamesa-2026.jpg" alt="Comuneras y comuneros en una pampamesa comunitaria" data-i18n-alt="Comuneras y comuneros en una pampamesa comunitaria" width="1600" height="1200" style="object-position:50% 40%" loading="lazy" decoding="async">
+            <span class="photo-category" data-i18n="Territorio">Territorio</span>
+          </a>
+          <div class="photo-body"><div class="photo-copy">
+            <p class="photo-meta" data-i18n="Encuentro comunitario · Octubre de 2026">Encuentro comunitario · Octubre de 2026</p>
+            <h3 class="photo-title" data-i18n="Pampamesa, semillas y tejido colectivo">Pampamesa, semillas y tejido colectivo</h3>
+            <p class="photo-desc" data-i18n="Comuneras, comuneros, mayores y jóvenes reunidos alrededor de la mesa ceremonial de flores, granos y frutos. La fuerza organizativa que sostiene la memoria, el alimento y el porvenir común.">Comuneras, comuneros, mayores y jóvenes reunidos alrededor de la mesa ceremonial de flores, granos y frutos. La fuerza organizativa que sostiene la memoria, el alimento y el porvenir común.</p>
+          </div><div class="photo-footer"><a class="photo-link" href="../assets/pampamesa-2026.jpg" target="_blank" rel="noopener noreferrer" data-i18n="Ver foto original →">Ver foto original →</a></div></div>
+        </article>
+        <article class="photo-card">
+          <a class="photo-frame" href="../assets/onu-delegacion-2025.jpg" target="_blank" rel="noopener noreferrer">
+            <img src="../assets/onu-delegacion-2025.jpg" alt="Darío Iza Pilaquinga junto a delegados indígenas en las Naciones Unidas" data-i18n-alt="Darío Iza Pilaquinga junto a delegados indígenas en las Naciones Unidas" width="1600" height="1200" style="object-position:50% 28%" loading="lazy" decoding="async">
+            <span class="photo-category" data-i18n="Diplomacia y Academia">Diplomacia y Academia</span>
+          </a>
+          <div class="photo-body"><div class="photo-copy">
+            <p class="photo-meta" data-i18n="Sede de la ONU · Abril de 2025">Sede de la ONU · Abril de 2025</p>
+            <h3 class="photo-title" data-i18n="Delegación indígena ante Naciones Unidas">Delegación indígena ante Naciones Unidas</h3>
+            <p class="photo-desc" data-i18n="Presencia colectiva junto a líderes y lideresas mayores en los salones de Naciones Unidas. La diplomacia de los pueblos llevando la voz territorial directamente a los foros multilaterales.">Presencia colectiva junto a líderes y lideresas mayores en los salones de Naciones Unidas. La diplomacia de los pueblos llevando la voz territorial directamente a los foros multilaterales.</p>
+          </div><div class="photo-footer"><a class="photo-link" href="../assets/onu-delegacion-2025.jpg" target="_blank" rel="noopener noreferrer" data-i18n="Ver foto original →">Ver foto original →</a></div></div>
+        </article>
       </div>
     </section>
 
@@ -392,22 +447,36 @@
       "Quito, Ecuador · Comunidad Ancestral La Toglla, Guangopolo": "Quito, Ecuador · La Toglla Ancestral Community, Guangopolo",
       "Nacionalidad Kichwa · Pueblo Kitu Kara": "Kichwa nationality · Kitu Kara People",
       "Ver trayectoria profesional": "Explore professional experience", "Volver al portafolio visual": "Back to visual portfolio",
-      "Autoridades del Pueblo Kitu Kara · 2024": "Kitu Kara People authorities · 2024",
       "Fotografía y simbolismo": "Photography & symbolism",
       "Territorio, memoria y comunidad": "Territory, memory & community",
       "El motivo geométrico escalonado se inspira en la chakana que aparece en estas imágenes. Acompaña este registro del territorio y de las comunidades que dan sentido a este trabajo.": "The stepped geometric motif is inspired by the chakana pictured here. It accompanies this visual record of the territory and communities at the heart of this work.",
-      "La chakana floral": "The floral chakana",
-      "Símbolo trazado con flores · 2026": "Symbol laid out with flowers · 2026",
-      "Encuentro y alimento compartido": "Gathering and shared food",
-      "Pampamesa comunitaria · 2026": "Community pampamesa · 2026",
-      "Territorio y agua": "Territory and water",
-      "Vertiente de la Comunidad Ancestral La Toglla · 2024": "Spring in the La Toglla Ancestral Community · 2024",
-      "Voces indígenas en espacios internacionales": "Indigenous voices in international spaces",
-      "Delegación indígena ante Naciones Unidas · 2025": "Indigenous delegation at the United Nations · 2025",
-      "Autoridades del Pueblo Kitu Kara reunidas bajo su estandarte": "Kitu Kara People authorities gathered beneath their banner",
-      "Chakana elaborada con flores en una ceremonia comunitaria": "Chakana made with flowers at a community gathering",
-      "Pampamesa comunitaria y encuentro colectivo": "Community pampamesa and collective gathering",
-      "Darío Iza Pilaquinga y una autoridad comunitaria junto a una vertiente": "Darío Iza Pilaquinga and a community authority beside a spring",
+      "Diplomacia y Academia": "Academia & diplomacy",
+      "Territorio": "Territory",
+      "Ritual y Archivo": "Ritual & archives",
+      "Pueblo Kitu Kara · Nacionalidad Kichwa": "Kitu Kara People · Kichwa nationality",
+      "Oxford, Reino Unido · Abril de 2024": "Oxford, UK · April 2024",
+      "Oxford: Academia e identidad desde el sur": "Oxford: Academia & Identity from the Global South",
+      "Participación en el marco de la Critical Indigenous Studies Network Conference en The Oxford Research Centre in the Humanities (TORCH), St. Anne’s College, University of Oxford. Un diálogo entre el pensamiento crítico universitario y las epistemologías andinas.": "Participation in the Critical Indigenous Studies Network Conference at The Oxford Research Centre in the Humanities (TORCH), St Anne’s College, University of Oxford: a dialogue between critical scholarship and Andean epistemologies.",
+      "Vara de Mando y autoridad comunitaria": "Staff of office and community authority",
+      "Autoridades del Pueblo Kitu Kara reunidas bajo el símbolo solar de ocho puntas. El ejercicio de la palabra, la Vara de Mando y el gobierno propio como pilares del pluralismo jurídico y la defensa territorial.": "Kitu Kara People authorities gather beneath their eight-pointed sun symbol. The staff of office, community deliberation, and self-governance are central to legal pluralism and territorial defense.",
+      "Territorio Kitu · Octubre de 2024": "Kitu territory · October 2024",
+      "Vertiente sagrada y llamado del churo": "Sacred spring and call of the churo",
+      "Recorrido territorial junto a una vertiente natural acompañada por el sonido ritual del churo (pututu). Registro de la relación inseparable entre agua, espiritualidad y memoria ancestral.": "A territorial walk to a natural spring accompanied by the ritual sound of the churo (pututu), documenting the close relationship between water, spirituality, and ancestral memory.",
+      "Encuentro andino · Agosto de 2026": "Andean gathering · August 2026",
+      "Chakana floral al aire libre": "Outdoor floral chakana",
+      "Una chakana de flores trazada sobre el pasto durante un encuentro andino. La imagen destaca el trabajo colectivo y el motivo geométrico.": "A floral chakana laid out on the grass during an Andean gathering. The image highlights collective work and the geometric motif.",
+      "Encuentro comunitario · Octubre de 2026": "Community gathering · October 2026",
+      "Pampamesa, semillas y tejido colectivo": "Pampamesa, seeds, and collective bonds",
+      "Comuneras, comuneros, mayores y jóvenes reunidos alrededor de la mesa ceremonial de flores, granos y frutos. La fuerza organizativa que sostiene la memoria, el alimento y el porvenir común.": "Community members, elders, and youth gather around a ceremonial table of flowers, grains, and fruit, sharing food and sustaining collective memory and community life.",
+      "Sede de la ONU · Abril de 2025": "United Nations headquarters · April 2025",
+      "Delegación indígena ante Naciones Unidas": "Indigenous delegation at the United Nations",
+      "Presencia colectiva junto a líderes y lideresas mayores en los salones de Naciones Unidas. La diplomacia de los pueblos llevando la voz territorial directamente a los foros multilaterales.": "Collective presence alongside Indigenous elders and leaders at the United Nations, bringing the voices of communities and territories directly to multilateral forums.",
+      "Ver foto original →": "View full-size photo →",
+      "Darío Iza Pilaquinga en la Universidad de Oxford, abril de 2024": "Darío Iza Pilaquinga at the University of Oxford, April 2024",
+      "Autoridades Kitu Kara reunidas bajo su estandarte": "Kitu Kara authorities gathered beneath their banner",
+      "Darío Iza Pilaquinga junto a una autoridad comunitaria en una vertiente de La Toglla": "Darío Iza Pilaquinga with a community authority at a spring in La Toglla",
+      "Chakana floral de ocho puntas trazada con pétalos sobre el pasto": "Eight-pointed floral chakana laid out with petals on the grass",
+      "Comuneras y comuneros en una pampamesa comunitaria": "Community members sharing a pampamesa",
       "Darío Iza Pilaquinga junto a delegados indígenas en las Naciones Unidas": "Darío Iza Pilaquinga with Indigenous delegates at the United Nations",
       "WWF Ecuador y CONFENIAE · febrero–marzo de 2024": "WWF Ecuador and CONFENIAE · February–March 2024",
       "Agronomes et Vétérinaires Sans Frontières (AVSF Ecuador) · marzo–julio de 2022": "Agronomes et Vétérinaires Sans Frontières (AVSF Ecuador) · March–July 2022",
